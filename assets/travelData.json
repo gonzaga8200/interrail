@@ -1,0 +1,5891 @@
+{
+  "year": 2004,
+  "trip": [
+    {
+      "city": "Cologne",
+      "date": "July 25",
+      "activities": {
+        "morning": [
+          {
+            "name": "Station: Hostel for Backpackers Cologne",
+            "corrected_name": "Station: Hostel for Backpackers Cologne",
+            "coordinates": {
+              "latitude": 50.9416,
+              "longitude": 6.9587
+            }
+          },
+          {
+            "name": "St. Mariä Himmelfahrt Church",
+            "corrected_name": "St. Mariä Himmelfahrt",
+            "coordinates": {
+              "latitude": 50.9431,
+              "longitude": 6.9592
+            }
+          },
+          {
+            "name": "Sankt Andreas",
+            "corrected_name": "St. Andreas",
+            "coordinates": {
+              "latitude": 50.9404,
+              "longitude": 6.9575
+            }
+          },
+          {
+            "name": "Dom",
+            "corrected_name": "Kölner Dom",
+            "coordinates": {
+              "latitude": 50.9413,
+              "longitude": 6.9582
+            }
+          },
+          {
+            "name": "Puerta Norte Romana",
+            "corrected_name": "Römertor Nord",
+            "coordinates": {
+              "latitude": 50.9417,
+              "longitude": 6.9571
+            }
+          },
+          {
+            "name": "Roncalli Platz",
+            "corrected_name": "Roncalliplatz",
+            "coordinates": {
+              "latitude": 50.9408,
+              "longitude": 6.9582
+            }
+          },
+          {
+            "name": "Museo Romano Germánico",
+            "corrected_name": "Römisch-Germanisches Museum",
+            "coordinates": {
+              "latitude": 50.9406,
+              "longitude": 6.9589
+            }
+          },
+          {
+            "name": "Museo Ludwig",
+            "corrected_name": "Museum Ludwig",
+            "coordinates": {
+              "latitude": 50.9405,
+              "longitude": 6.9602
+            }
+          },
+          {
+            "name": "Philarmonie",
+            "corrected_name": "Kölner Philharmonie",
+            "coordinates": {
+              "latitude": 50.9397,
+              "longitude": 6.9595
+            }
+          },
+          {
+            "name": "Rhein",
+            "corrected_name": "Rhine River (Cologne)",
+            "coordinates": {
+              "latitude": 50.9388,
+              "longitude": 6.9632
+            }
+          },
+          {
+            "name": "Fisch Marktet",
+            "corrected_name": "Fischmarkt",
+            "coordinates": {
+              "latitude": 50.9347,
+              "longitude": 6.9615
+            }
+          },
+          {
+            "name": "Grob Sankt Martin",
+            "corrected_name": "Groß St. Martin",
+            "coordinates": {
+              "latitude": 50.936,
+              "longitude": 6.9605
+            }
+          },
+          {
+            "name": "Martins Quarter",
+            "corrected_name": "Martiniviertel (around Groß St. Martin)",
+            "coordinates": {
+              "latitude": 50.936,
+              "longitude": 6.9605
+            }
+          },
+          {
+            "name": "Heu Markt",
+            "corrected_name": "Heumarkt",
+            "coordinates": {
+              "latitude": 50.9358,
+              "longitude": 6.9568
+            }
+          },
+          {
+            "name": "Gürzenich",
+            "corrected_name": "Gürzenich Köln",
+            "coordinates": {
+              "latitude": 50.9352,
+              "longitude": 6.9547
+            }
+          },
+          {
+            "name": "Wallraf Richartz Museum / Fondation Corboud",
+            "corrected_name": "Wallraf-Richartz-Museum & Fondation Corboud",
+            "coordinates": {
+              "latitude": 50.9372,
+              "longitude": 6.9566
+            }
+          },
+          {
+            "name": "Mikwe",
+            "corrected_name": "Mikwe (Medieval Jewish Ritual Bath)",
+            "coordinates": {
+              "latitude": 50.9376,
+              "longitude": 6.9575
+            }
+          },
+          {
+            "name": "Alter Markt",
+            "corrected_name": "Alter Markt",
+            "coordinates": {
+              "latitude": 50.9376,
+              "longitude": 6.9574
+            }
+          },
+          {
+            "name": "Rathaus",
+            "corrected_name": "Kölner Rathaus",
+            "coordinates": {
+              "latitude": 50.9373,
+              "longitude": 6.9568
+            }
+          },
+          {
+            "name": "Am Hof",
+            "corrected_name": "Am Hof",
+            "coordinates": {
+              "latitude": 50.9382,
+              "longitude": 6.9573
+            }
+          },
+          {
+            "name": "Wallraf Platz",
+            "corrected_name": "Wallrafplatz",
+            "coordinates": {
+              "latitude": 50.9372,
+              "longitude": 6.9566
+            }
+          },
+          {
+            "name": "Hauptbahnhof",
+            "corrected_name": "Köln Hauptbahnhof",
+            "coordinates": {
+              "latitude": 50.9427,
+              "longitude": 6.9587
+            }
+          },
+          {
+            "name": "Station: Hostel for backpackers",
+            "corrected_name": "Station: Hostel for Backpackers Cologne",
+            "coordinates": {
+              "latitude": 50.9416,
+              "longitude": 6.9587
+            }
+          }
+        ],
+        "afternoon": [
+          {
+            "name": "Station: Hostel for backpackers",
+            "corrected_name": "Station: Hostel for Backpackers Cologne",
+            "coordinates": {
+              "latitude": 50.9416,
+              "longitude": 6.9587
+            }
+          },
+          {
+            "name": "St. Mariä Himmelfahrt Church",
+            "corrected_name": "St. Mariä Himmelfahrt",
+            "coordinates": {
+              "latitude": 50.9431,
+              "longitude": 6.9592
+            }
+          },
+          {
+            "name": "Sankt Andreas",
+            "corrected_name": "St. Andreas",
+            "coordinates": {
+              "latitude": 50.9404,
+              "longitude": 6.9575
+            }
+          },
+          {
+            "name": "Dom",
+            "corrected_name": "Kölner Dom",
+            "coordinates": {
+              "latitude": 50.9413,
+              "longitude": 6.9582
+            }
+          },
+          {
+            "name": "Sankt Gereon",
+            "corrected_name": "St. Gereon's Basilica",
+            "coordinates": {
+              "latitude": 50.9442,
+              "longitude": 6.9458
+            }
+          },
+          {
+            "name": "Hohenzollern Ring",
+            "corrected_name": "Hohenzollernring",
+            "coordinates": {
+              "latitude": 50.9442,
+              "longitude": 6.9427
+            }
+          },
+          {
+            "name": "Hahnentorburg",
+            "corrected_name": "Hahnentorburg",
+            "coordinates": {
+              "latitude": 50.937,
+              "longitude": 6.9388
+            }
+          },
+          {
+            "name": "Rudolf Platz",
+            "corrected_name": "Rudolfplatz",
+            "coordinates": {
+              "latitude": 50.9373,
+              "longitude": 6.9392
+            }
+          },
+          {
+            "name": "Sankt Aposteln",
+            "corrected_name": "St. Aposteln",
+            "coordinates": {
+              "latitude": 50.9366,
+              "longitude": 6.9507
+            }
+          },
+          {
+            "name": "Neumarkt",
+            "corrected_name": "Neumarkt",
+            "coordinates": {
+              "latitude": 50.9338,
+              "longitude": 6.9506
+            }
+          },
+          {
+            "name": "Sankt Pantaleon",
+            "corrected_name": "St. Pantaleon's Church",
+            "coordinates": {
+              "latitude": 50.9298,
+              "longitude": 6.9508
+            }
+          },
+          {
+            "name": "Sachsen Ring",
+            "corrected_name": "Sachsenring",
+            "coordinates": {
+              "latitude": 50.9297,
+              "longitude": 6.9502
+            }
+          },
+          {
+            "name": "Kartäuserwall",
+            "corrected_name": "Karthäuserwall",
+            "coordinates": {
+              "latitude": 50.9247,
+              "longitude": 6.9529
+            }
+          },
+          {
+            "name": "Ulrepforte",
+            "corrected_name": "Ulrepforte",
+            "coordinates": {
+              "latitude": 50.9252,
+              "longitude": 6.9555
+            }
+          },
+          {
+            "name": "Chlodwing Platz",
+            "corrected_name": "Chlodwigplatz",
+            "coordinates": {
+              "latitude": 50.925,
+              "longitude": 6.963
+            }
+          },
+          {
+            "name": "Severinstorburg",
+            "corrected_name": "Severinstorburg",
+            "coordinates": {
+              "latitude": 50.9252,
+              "longitude": 6.9585
+            }
+          },
+          {
+            "name": "Sankt Severin",
+            "corrected_name": "St. Severin",
+            "coordinates": {
+              "latitude": 50.9284,
+              "longitude": 6.9615
+            }
+          },
+          {
+            "name": "Rheinauhafen",
+            "corrected_name": "Rheinauhafen",
+            "coordinates": {
+              "latitude": 50.9285,
+              "longitude": 6.9675
+            }
+          },
+          {
+            "name": "Malakoff tower",
+            "corrected_name": "Malakoffturm",
+            "coordinates": {
+              "latitude": 50.9323,
+              "longitude": 6.9686
+            }
+          },
+          {
+            "name": "Chocolate Museum",
+            "corrected_name": "Schokoladenmuseum",
+            "coordinates": {
+              "latitude": 50.9323,
+              "longitude": 6.9686
+            }
+          },
+          {
+            "name": "Sankt Maria Lyskirchen",
+            "corrected_name": "St. Maria in Lyskirchen",
+            "coordinates": {
+              "latitude": 50.9329,
+              "longitude": 6.9634
+            }
+          },
+          {
+            "name": "Rhein",
+            "corrected_name": "Rhine River (Cologne)",
+            "coordinates": {
+              "latitude": 50.9388,
+              "longitude": 6.9632
+            }
+          },
+          {
+            "name": "Deutzer Brücke",
+            "corrected_name": "Deutzer Brücke",
+            "coordinates": {
+              "latitude": 50.9372,
+              "longitude": 6.9675
+            }
+          },
+          {
+            "name": "Honen zollernbrücke",
+            "corrected_name": "Hohenzollernbrücke",
+            "coordinates": {
+              "latitude": 50.9405,
+              "longitude": 6.966
+            }
+          },
+          {
+            "name": "Dom",
+            "corrected_name": "Kölner Dom",
+            "coordinates": {
+              "latitude": 50.9413,
+              "longitude": 6.9582
+            }
+          },
+          {
+            "name": "Station: Hostel for backpackers",
+            "corrected_name": "Station: Hostel for Backpackers Cologne",
+            "coordinates": {
+              "latitude": 50.9416,
+              "longitude": 6.9587
+            }
+          }
+        ]
+      }
+    },
+    {
+      "city": "Heidelberg",
+      "date": "July 26",
+      "activities": [
+        {
+          "name": "Hauptbahnhof",
+          "corrected_name": "Heidelberg Hauptbahnhof",
+          "coordinates": {
+            "latitude": 49.4026,
+            "longitude": 8.6756
+          }
+        },
+        {
+          "name": "Kurfürsten Anlage",
+          "corrected_name": "Kurfürsten-Anlage",
+          "coordinates": {
+            "latitude": 49.403,
+            "longitude": 8.679
+          }
+        },
+        {
+          "name": "Bismarck Platz",
+          "corrected_name": "Bismarckplatz",
+          "coordinates": {
+            "latitude": 49.4079,
+            "longitude": 8.6836
+          }
+        },
+        {
+          "name": "Hauptstrasse",
+          "corrected_name": "Hauptstraße",
+          "coordinates": {
+            "latitude": 49.4107,
+            "longitude": 8.6917
+          }
+        },
+        {
+          "name": "St. Anna Kirche",
+          "corrected_name": "St. Anna-Kirche",
+          "coordinates": {
+            "latitude": 49.4101,
+            "longitude": 8.6865
+          }
+        },
+        {
+          "name": "Inst. f. Geschichtl. Rechtswissensch (Antiguo orfanato).",
+          "corrected_name": "Institut für Geschichtliche Rechtswissenschaft (Former Orphanage)",
+          "coordinates": {
+            "latitude": 49.4104,
+            "longitude": 8.6875
+          }
+        },
+        {
+          "name": "Dolm. Inst. (Institutos de Ciencias Naturales)",
+          "corrected_name": "Institutes of Natural Sciences (Heidelberg University)",
+          "coordinates": {
+            "latitude": 49.4124,
+            "longitude": 8.6787
+          }
+        },
+        {
+          "name": "Fr. Ebert Platz",
+          "corrected_name": "Friedrich-Ebert-Platz",
+          "coordinates": {
+            "latitude": 49.4104,
+            "longitude": 8.6924
+          }
+        },
+        {
+          "name": "Palacio del Conde Von Wieser",
+          "corrected_name": "Palais Graf von Wieser",
+          "coordinates": {
+            "latitude": 49.4107,
+            "longitude": 8.7011
+          }
+        },
+        {
+          "name": "Märzgarten Sp. Platz",
+          "corrected_name": "Märzgärtchen / Spitalgasse",
+          "coordinates": {
+            "latitude": 49.4104,
+            "longitude": 8.6993
+          }
+        },
+        {
+          "name": "Erlöser K. (Convento de las Dominicas)",
+          "corrected_name": "Dominikanerkonvent Heidelberg (former Dominican Convent)",
+          "coordinates": {
+            "latitude": 49.4104,
+            "longitude": 8.7001
+          }
+        },
+        {
+          "name": "Plöck",
+          "corrected_name": "Plöck",
+          "coordinates": {
+            "latitude": 49.4095,
+            "longitude": 8.7024
+          }
+        },
+        {
+          "name": "Peters Kirche",
+          "corrected_name": "Peterskirche",
+          "coordinates": {
+            "latitude": 49.4103,
+            "longitude": 8.7051
+          }
+        },
+        {
+          "name": "Uni. Bibliothek.",
+          "corrected_name": "Universitätsbibliothek Heidelberg",
+          "coordinates": {
+            "latitude": 49.4103,
+            "longitude": 8.7011
+          }
+        },
+        {
+          "name": "Neue Universität",
+          "corrected_name": "Neue Universität",
+          "coordinates": {
+            "latitude": 49.4106,
+            "longitude": 8.7029
+          }
+        },
+        {
+          "name": "Universitäts Platz",
+          "corrected_name": "Universitätsplatz",
+          "coordinates": {
+            "latitude": 49.4103,
+            "longitude": 8.7026
+          }
+        },
+        {
+          "name": "Alte Universität",
+          "corrected_name": "Alte Universität",
+          "coordinates": {
+            "latitude": 49.4103,
+            "longitude": 8.7028
+          }
+        },
+        {
+          "name": "Verw. Geb. Prinz Carl.",
+          "corrected_name": "Hotel Prinz Carl (Verwaltungsgebäude)",
+          "coordinates": {
+            "latitude": 49.4097,
+            "longitude": 8.7024
+          }
+        },
+        {
+          "name": "Korn Markt",
+          "corrected_name": "Kornmarkt",
+          "coordinates": {
+            "latitude": 49.4109,
+            "longitude": 8.701
+          }
+        },
+        {
+          "name": "Palais Graim Berg",
+          "corrected_name": "Palais Graimberg",
+          "coordinates": {
+            "latitude": 49.4108,
+            "longitude": 8.7008
+          }
+        },
+        {
+          "name": "Scholss Castle",
+          "corrected_name": "Heidelberg Castle (Schloss Heidelberg)",
+          "coordinates": {
+            "latitude": 49.4128,
+            "longitude": 8.7088
+          }
+        },
+        {
+          "name": "Scholssgarten",
+          "corrected_name": "Schlossgarten (Heidelberg Castle Garden)",
+          "coordinates": {
+            "latitude": 49.4124,
+            "longitude": 8.7099
+          }
+        },
+        {
+          "name": "Scholssberg",
+          "corrected_name": "Schlossberg (Castle Hill)",
+          "coordinates": {
+            "latitude": 49.4128,
+            "longitude": 8.7118
+          }
+        },
+        {
+          "name": "Neue Scholssstrasse",
+          "corrected_name": "Neue Schlossstraße",
+          "coordinates": {
+            "latitude": 49.4132,
+            "longitude": 8.7084
+          }
+        },
+        {
+          "name": "Verw. Geb. Prinz Carl.",
+          "corrected_name": "Hotel Prinz Carl (Verwaltungsgebäude)",
+          "coordinates": {
+            "latitude": 49.4097,
+            "longitude": 8.7024
+          }
+        },
+        {
+          "name": "Korn Markt",
+          "corrected_name": "Kornmarkt",
+          "coordinates": {
+            "latitude": 49.4109,
+            "longitude": 8.701
+          }
+        },
+        {
+          "name": "Palacio Boisserée",
+          "corrected_name": "Palais Boisserée",
+          "coordinates": {
+            "latitude": 49.4127,
+            "longitude": 8.7061
+          }
+        },
+        {
+          "name": "Karls Platz",
+          "corrected_name": "Karlsplatz",
+          "coordinates": {
+            "latitude": 49.4116,
+            "longitude": 8.7058
+          }
+        },
+        {
+          "name": "Palacio de los Grandes Duques",
+          "corrected_name": "Palais des Großherzogs (Grand Duke's Palace)",
+          "coordinates": {
+            "latitude": 49.411,
+            "longitude": 8.7065
+          }
+        },
+        {
+          "name": "Hauptstrasse",
+          "corrected_name": "Hauptstraße",
+          "coordinates": {
+            "latitude": 49.4107,
+            "longitude": 8.6917
+          }
+        },
+        {
+          "name": "Haus Bulh",
+          "corrected_name": "Haus Buhl",
+          "coordinates": {
+            "latitude": 49.4124,
+            "longitude": 8.7095
+          }
+        },
+        {
+          "name": "Palacio Weimar",
+          "corrected_name": "Palais Weimar",
+          "coordinates": {
+            "latitude": 49.4127,
+            "longitude": 8.7065
+          }
+        },
+        {
+          "name": "Karlstor",
+          "corrected_name": "Karlstor",
+          "coordinates": {
+            "latitude": 49.4117,
+            "longitude": 8.714
+          }
+        },
+        {
+          "name": "Am Hackteufel",
+          "corrected_name": "Am Hackteufel",
+          "coordinates": {
+            "latitude": 49.4137,
+            "longitude": 8.7077
+          }
+        },
+        {
+          "name": "Neckar",
+          "corrected_name": "Neckar River (Heidelberg)",
+          "coordinates": {
+            "latitude": 49.414,
+            "longitude": 8.7045
+          }
+        },
+        {
+          "name": "A. Schmitt henner Haus",
+          "corrected_name": "A. Schmitthenner Haus",
+          "coordinates": {
+            "latitude": 49.4139,
+            "longitude": 8.7073
+          }
+        },
+        {
+          "name": "Markt Platz",
+          "corrected_name": "Marktplatz",
+          "coordinates": {
+            "latitude": 49.4123,
+            "longitude": 8.7001
+          }
+        },
+        {
+          "name": "Rathaus",
+          "corrected_name": "Heidelberg Rathaus",
+          "coordinates": {
+            "latitude": 49.4124,
+            "longitude": 8.7002
+          }
+        },
+        {
+          "name": "Haus Ritter",
+          "corrected_name": "Haus zum Ritter",
+          "coordinates": {
+            "latitude": 49.4124,
+            "longitude": 8.7005
+          }
+        },
+        {
+          "name": "Iglesia del Espíritu Santo",
+          "corrected_name": "Heiliggeistkirche",
+          "coordinates": {
+            "latitude": 49.4123,
+            "longitude": 8.6997
+          }
+        },
+        {
+          "name": "Fischmarkt",
+          "corrected_name": "Fischmarkt (Heidelberg)",
+          "coordinates": {
+            "latitude": 49.4125,
+            "longitude": 8.6994
+          }
+        },
+        {
+          "name": "Haus Traitteur",
+          "corrected_name": "Haus Traitteur",
+          "coordinates": {
+            "latitude": 49.4128,
+            "longitude": 8.6985
+          }
+        },
+        {
+          "name": "Am Brückentor",
+          "corrected_name": "Am Brückentor",
+          "coordinates": {
+            "latitude": 49.4138,
+            "longitude": 8.7011
+          }
+        },
+        {
+          "name": "Karl Theodor Brücke",
+          "corrected_name": "Karl-Theodor-Brücke (Old Bridge)",
+          "coordinates": {
+            "latitude": 49.4136,
+            "longitude": 8.7016
+          }
+        },
+        {
+          "name": "Haus Cajeth",
+          "corrected_name": "Haus Cajeth",
+          "coordinates": {
+            "latitude": 49.4139,
+            "longitude": 8.7018
+          }
+        },
+        {
+          "name": "Palais Rischer",
+          "corrected_name": "Palais Rischer",
+          "coordinates": {
+            "latitude": 49.4136,
+            "longitude": 8.6996
+          }
+        },
+        {
+          "name": "Haus Sibley",
+          "corrected_name": "Haus Sibley",
+          "coordinates": {
+            "latitude": 49.4135,
+            "longitude": 8.6994
+          }
+        },
+        {
+          "name": "Heu Markt",
+          "corrected_name": "Heumarkt (Heidelberg)",
+          "coordinates": {
+            "latitude": 49.4132,
+            "longitude": 8.6983
+          }
+        },
+        {
+          "name": "Heuscheuer",
+          "corrected_name": "Heuscheuer",
+          "coordinates": {
+            "latitude": 49.413,
+            "longitude": 8.6975
+          }
+        },
+        {
+          "name": "Mensa",
+          "corrected_name": "Mensa (Heidelberg University)",
+          "coordinates": {
+            "latitude": 49.4138,
+            "longitude": 8.6967
+          }
+        },
+        {
+          "name": "Marstall",
+          "corrected_name": "Marstall (Old University Stables)",
+          "coordinates": {
+            "latitude": 49.4136,
+            "longitude": 8.6958
+          }
+        },
+        {
+          "name": "Krahnen Platz",
+          "corrected_name": "Krahnenplatz",
+          "coordinates": {
+            "latitude": 49.414,
+            "longitude": 8.6946
+          }
+        },
+        {
+          "name": "Haus Raquet",
+          "corrected_name": "Haus Raquet",
+          "coordinates": {
+            "latitude": 49.4137,
+            "longitude": 8.6942
+          }
+        },
+        {
+          "name": "Palais Morass",
+          "corrected_name": "Palais Morass",
+          "coordinates": {
+            "latitude": 49.4122,
+            "longitude": 8.6917
+          }
+        },
+        {
+          "name": "Hauptstrasse",
+          "corrected_name": "Hauptstraße",
+          "coordinates": {
+            "latitude": 49.4107,
+            "longitude": 8.6917
+          }
+        },
+        {
+          "name": "Bismarck Platz",
+          "corrected_name": "Bismarckplatz",
+          "coordinates": {
+            "latitude": 49.4079,
+            "longitude": 8.6836
+          }
+        },
+        {
+          "name": "Kurfürsten Anlage",
+          "corrected_name": "Kurfürsten-Anlage",
+          "coordinates": {
+            "latitude": 49.403,
+            "longitude": 8.679
+          }
+        },
+        {
+          "name": "Hauptbahnhof",
+          "corrected_name": "Heidelberg Hauptbahnhof",
+          "coordinates": {
+            "latitude": 49.4026,
+            "longitude": 8.6756
+          }
+        }
+      ]
+    },
+    {
+      "city": "Hamburg",
+      "date": "July 27",
+      "activities": [
+        {
+          "name": "Jugendherberge Auf dem Stintfang",
+          "corrected_name": "Jugendherberge Hamburg Stintfang",
+          "coordinates": {
+            "latitude": 53.5469,
+            "longitude": 9.9701
+          }
+        },
+        {
+          "name": "St. Michaelis Church",
+          "corrected_name": "Hauptkirche St. Michaelis (Michel)",
+          "coordinates": {
+            "latitude": 53.5487,
+            "longitude": 9.9841
+          }
+        },
+        {
+          "name": "Grossneumarkt",
+          "corrected_name": "Großneumarkt",
+          "coordinates": {
+            "latitude": 53.5501,
+            "longitude": 9.9803
+          }
+        },
+        {
+          "name": "Brahms Museum",
+          "corrected_name": "Brahms-Museum",
+          "coordinates": {
+            "latitude": 53.5502,
+            "longitude": 9.9804
+          }
+        },
+        {
+          "name": "Museum of Hamburg History",
+          "corrected_name": "Museum für Hamburgische Geschichte",
+          "coordinates": {
+            "latitude": 53.5542,
+            "longitude": 9.9786
+          }
+        },
+        {
+          "name": "Wallanlagen",
+          "corrected_name": "Wallanlagen (Hamburg)",
+          "coordinates": {
+            "latitude": 53.556,
+            "longitude": 9.977
+          }
+        },
+        {
+          "name": "The Courts",
+          "corrected_name": "Hamburgische Gerichte (Courts)",
+          "coordinates": {
+            "latitude": 53.557,
+            "longitude": 9.984
+          }
+        },
+        {
+          "name": "Sieveking Platz",
+          "corrected_name": "Sievekingplatz",
+          "coordinates": {
+            "latitude": 53.5562,
+            "longitude": 9.9845
+          }
+        },
+        {
+          "name": "Wallanlagen",
+          "corrected_name": "Wallanlagen (Hamburg)",
+          "coordinates": {
+            "latitude": 53.556,
+            "longitude": 9.977
+          }
+        },
+        {
+          "name": "Blomen",
+          "corrected_name": "Planten un Blomen",
+          "coordinates": {
+            "latitude": 53.5606,
+            "longitude": 9.9818
+          }
+        },
+        {
+          "name": "Congress Centre Hamburg",
+          "corrected_name": "Congress Center Hamburg (CCH)",
+          "coordinates": {
+            "latitude": 53.5619,
+            "longitude": 9.9829
+          }
+        },
+        {
+          "name": "Theodor Heuss Platz",
+          "corrected_name": "Theodor-Heuss-Platz",
+          "coordinates": {
+            "latitude": 53.5654,
+            "longitude": 9.9877
+          }
+        },
+        {
+          "name": "Moorgeide",
+          "corrected_name": "Moorweide",
+          "coordinates": {
+            "latitude": 53.565,
+            "longitude": 9.984
+          }
+        },
+        {
+          "name": "University",
+          "corrected_name": "Universität Hamburg",
+          "coordinates": {
+            "latitude": 53.5676,
+            "longitude": 9.9859
+          }
+        },
+        {
+          "name": "Alsterglacis",
+          "corrected_name": "Alsterglacis",
+          "coordinates": {
+            "latitude": 53.5659,
+            "longitude": 9.9926
+          }
+        },
+        {
+          "name": "Alsterufer",
+          "corrected_name": "Alsterufer",
+          "coordinates": {
+            "latitude": 53.5668,
+            "longitude": 10.0016
+          }
+        },
+        {
+          "name": "Aussenalster",
+          "corrected_name": "Außenalster",
+          "coordinates": {
+            "latitude": 53.571,
+            "longitude": 10.0102
+          }
+        },
+        {
+          "name": "Alsterufer",
+          "corrected_name": "Alsterufer",
+          "coordinates": {
+            "latitude": 53.5668,
+            "longitude": 10.0016
+          }
+        },
+        {
+          "name": "Kennedybrücke",
+          "corrected_name": "Kennedybrücke",
+          "coordinates": {
+            "latitude": 53.5558,
+            "longitude": 9.998
+          }
+        },
+        {
+          "name": "Ferdinandstor",
+          "corrected_name": "Ferdinandstor",
+          "coordinates": {
+            "latitude": 53.5548,
+            "longitude": 9.9962
+          }
+        },
+        {
+          "name": "Binnenalster",
+          "corrected_name": "Binnenalster",
+          "coordinates": {
+            "latitude": 53.5554,
+            "longitude": 9.993
+          }
+        },
+        {
+          "name": "Georgs Platz",
+          "corrected_name": "Georgsplatz",
+          "coordinates": {
+            "latitude": 53.5539,
+            "longitude": 10.0011
+          }
+        },
+        {
+          "name": "St Jacobi Church",
+          "corrected_name": "Hauptkirche St. Jacobi",
+          "coordinates": {
+            "latitude": 53.5516,
+            "longitude": 10.0006
+          }
+        },
+        {
+          "name": "St Petri Church",
+          "corrected_name": "Hauptkirche St. Petri",
+          "coordinates": {
+            "latitude": 53.5518,
+            "longitude": 9.9946
+          }
+        },
+        {
+          "name": "Rathaus Markt",
+          "corrected_name": "Rathausmarkt",
+          "coordinates": {
+            "latitude": 53.5507,
+            "longitude": 9.9926
+          }
+        },
+        {
+          "name": "Rathaus",
+          "corrected_name": "Hamburger Rathaus",
+          "coordinates": {
+            "latitude": 53.5503,
+            "longitude": 9.992
+          }
+        },
+        {
+          "name": "Rödings Markt",
+          "corrected_name": "Rödingsmarkt",
+          "coordinates": {
+            "latitude": 53.548,
+            "longitude": 9.9859
+          }
+        },
+        {
+          "name": "Baumwall",
+          "corrected_name": "Baumwall",
+          "coordinates": {
+            "latitude": 53.5458,
+            "longitude": 9.9845
+          }
+        },
+        {
+          "name": "Harbour Towers",
+          "corrected_name": "HafenCity Towers (General Area)",
+          "coordinates": {
+            "latitude": 53.542,
+            "longitude": 9.994
+          }
+        },
+        {
+          "name": "Sporthafen",
+          "corrected_name": "Sporthafen Hamburg",
+          "coordinates": {
+            "latitude": 53.5427,
+            "longitude": 9.9806
+          }
+        },
+        {
+          "name": "Niederhafen",
+          "corrected_name": "Niederhafen",
+          "coordinates": {
+            "latitude": 53.543,
+            "longitude": 9.976
+          }
+        },
+        {
+          "name": "Feuerschiff",
+          "corrected_name": "Feuerschiff LV 13 ELBE 1",
+          "coordinates": {
+            "latitude": 53.5456,
+            "longitude": 9.9705
+          }
+        },
+        {
+          "name": "Cap San Diego",
+          "corrected_name": "Cap San Diego",
+          "coordinates": {
+            "latitude": 53.5456,
+            "longitude": 9.9696
+          }
+        },
+        {
+          "name": "Jugendherberge Auf dem Stintfang",
+          "corrected_name": "Jugendherberge Hamburg Stintfang",
+          "coordinates": {
+            "latitude": 53.5469,
+            "longitude": 9.9701
+          }
+        }
+      ]
+    },
+    {
+      "city": "Copenhagen",
+      "date": "July 28",
+      "activities": [
+        {
+          "name": "City Public Hostel Vesterbro Ungdomsgard",
+          "corrected_name": "Vesterbro Ungdomsgård (Youth Centre)",
+          "coordinates": {
+            "latitude": 55.6704,
+            "longitude": 12.5484
+          }
+        },
+        {
+          "name": "Vesterbrogade",
+          "corrected_name": "Vesterbrogade",
+          "coordinates": {
+            "latitude": 55.6726,
+            "longitude": 12.5511
+          }
+        },
+        {
+          "name": "Tivoli",
+          "corrected_name": "Tivoli Gardens",
+          "coordinates": {
+            "latitude": 55.6756,
+            "longitude": 12.5663
+          }
+        },
+        {
+          "name": "Radhus Pladsen",
+          "corrected_name": "Rådhuspladsen",
+          "coordinates": {
+            "latitude": 55.6763,
+            "longitude": 12.5684
+          }
+        },
+        {
+          "name": "Radhus",
+          "corrected_name": "Københavns Rådhus",
+          "coordinates": {
+            "latitude": 55.6762,
+            "longitude": 12.5681
+          }
+        },
+        {
+          "name": "Frederiksberggade",
+          "corrected_name": "Frederiksberggade",
+          "coordinates": {
+            "latitude": 55.6766,
+            "longitude": 12.5707
+          }
+        },
+        {
+          "name": "Dom Huset",
+          "corrected_name": "Domhuset (Copenhagen Courthouse)",
+          "coordinates": {
+            "latitude": 55.6792,
+            "longitude": 12.5694
+          }
+        },
+        {
+          "name": "Gammeltorv",
+          "corrected_name": "Gammeltorv",
+          "coordinates": {
+            "latitude": 55.6792,
+            "longitude": 12.5705
+          }
+        },
+        {
+          "name": "Nytorv",
+          "corrected_name": "Nytorv",
+          "coordinates": {
+            "latitude": 55.679,
+            "longitude": 12.5709
+          }
+        },
+        {
+          "name": "Vimmel Skaftet",
+          "corrected_name": "Vimmelskaftet",
+          "coordinates": {
+            "latitude": 55.6775,
+            "longitude": 12.5719
+          }
+        },
+        {
+          "name": "Vor Frue Kirke",
+          "corrected_name": "Vor Frue Kirke (Copenhagen Cathedral)",
+          "coordinates": {
+            "latitude": 55.6806,
+            "longitude": 12.5698
+          }
+        },
+        {
+          "name": "Universitet",
+          "corrected_name": "Københavns Universitet (Main Campus)",
+          "coordinates": {
+            "latitude": 55.6809,
+            "longitude": 12.5708
+          }
+        },
+        {
+          "name": "Skt. Petri Kirke",
+          "corrected_name": "Sankt Petri Kirke",
+          "coordinates": {
+            "latitude": 55.6809,
+            "longitude": 12.5704
+          }
+        },
+        {
+          "name": "Orsteds Parken",
+          "corrected_name": "Ørstedsparken",
+          "coordinates": {
+            "latitude": 55.6816,
+            "longitude": 12.5647
+          }
+        },
+        {
+          "name": "Frederiksborg",
+          "corrected_name": "Frederiksberg Have (Frederiksberg Gardens)",
+          "coordinates": {
+            "latitude": 55.6835,
+            "longitude": 12.5292
+          }
+        },
+        {
+          "name": "Kultorvet",
+          "corrected_name": "Kultorvet",
+          "coordinates": {
+            "latitude": 55.6826,
+            "longitude": 12.5746
+          }
+        },
+        {
+          "name": "Rundetarn",
+          "corrected_name": "Rundetårn",
+          "coordinates": {
+            "latitude": 55.6833,
+            "longitude": 12.5765
+          }
+        },
+        {
+          "name": "Trinitatis Kirke",
+          "corrected_name": "Trinitatis Kirke",
+          "coordinates": {
+            "latitude": 55.6832,
+            "longitude": 12.5765
+          }
+        },
+        {
+          "name": "Kobmagergade",
+          "corrected_name": "Købmagergade",
+          "coordinates": {
+            "latitude": 55.6817,
+            "longitude": 12.5756
+          }
+        },
+        {
+          "name": "Stroget",
+          "corrected_name": "Strøget",
+          "coordinates": {
+            "latitude": 55.6788,
+            "longitude": 12.5739
+          }
+        },
+        {
+          "name": "Gammel Strand",
+          "corrected_name": "Gammel Strand",
+          "coordinates": {
+            "latitude": 55.6775,
+            "longitude": 12.5786
+          }
+        },
+        {
+          "name": "Slots Kirken",
+          "corrected_name": "Christiansborg Palace Chapel (Slotsholmens Kirke)",
+          "coordinates": {
+            "latitude": 55.6756,
+            "longitude": 12.5802
+          }
+        },
+        {
+          "name": "Cristiansbourg",
+          "corrected_name": "Christiansborg Palace",
+          "coordinates": {
+            "latitude": 55.6754,
+            "longitude": 12.5808
+          }
+        },
+        {
+          "name": "Ridebane",
+          "corrected_name": "Ridebanen (Christiansborg Riding Grounds)",
+          "coordinates": {
+            "latitude": 55.6766,
+            "longitude": 12.5796
+          }
+        },
+        {
+          "name": "Kgl. Bibliothek",
+          "corrected_name": "Det Kongelige Bibliotek (Black Diamond)",
+          "coordinates": {
+            "latitude": 55.6738,
+            "longitude": 12.587
+          }
+        },
+        {
+          "name": "Borsen",
+          "corrected_name": "Børsen (Old Stock Exchange)",
+          "coordinates": {
+            "latitude": 55.6756,
+            "longitude": 12.5839
+          }
+        },
+        {
+          "name": "Holmens Kirke",
+          "corrected_name": "Holmens Kirke",
+          "coordinates": {
+            "latitude": 55.6769,
+            "longitude": 12.5843
+          }
+        },
+        {
+          "name": "Skt Nikolaj Kirke",
+          "corrected_name": "Nikolaj Kunsthal (Former St. Nikolaj Church)",
+          "coordinates": {
+            "latitude": 55.6791,
+            "longitude": 12.5808
+          }
+        },
+        {
+          "name": "Ostergade",
+          "corrected_name": "Østergade",
+          "coordinates": {
+            "latitude": 55.6787,
+            "longitude": 12.581
+          }
+        },
+        {
+          "name": "City Passage",
+          "corrected_name": "City Passage (General Area)",
+          "coordinates": {
+            "latitude": 55.679,
+            "longitude": 12.578
+          }
+        },
+        {
+          "name": "Kongens Have",
+          "corrected_name": "Kongens Have (King's Garden)",
+          "coordinates": {
+            "latitude": 55.684,
+            "longitude": 12.5787
+          }
+        },
+        {
+          "name": "Kongens Nytorv",
+          "corrected_name": "Kongens Nytorv",
+          "coordinates": {
+            "latitude": 55.6791,
+            "longitude": 12.5855
+          }
+        },
+        {
+          "name": "Charlottenborg",
+          "corrected_name": "Charlottenborg Palace",
+          "coordinates": {
+            "latitude": 55.6783,
+            "longitude": 12.5866
+          }
+        },
+        {
+          "name": "Ostergade",
+          "corrected_name": "Østergade",
+          "coordinates": {
+            "latitude": 55.6787,
+            "longitude": 12.581
+          }
+        },
+        {
+          "name": "Amagertorv",
+          "corrected_name": "Amagertorv",
+          "coordinates": {
+            "latitude": 55.6778,
+            "longitude": 12.5759
+          }
+        },
+        {
+          "name": "Vimmel Skaftet",
+          "corrected_name": "Vimmelskaftet",
+          "coordinates": {
+            "latitude": 55.6775,
+            "longitude": 12.5719
+          }
+        },
+        {
+          "name": "Frederiksberggade",
+          "corrected_name": "Frederiksberggade",
+          "coordinates": {
+            "latitude": 55.6766,
+            "longitude": 12.5707
+          }
+        },
+        {
+          "name": "Radhus Pladsen",
+          "corrected_name": "Rådhuspladsen",
+          "coordinates": {
+            "latitude": 55.6763,
+            "longitude": 12.5684
+          }
+        },
+        {
+          "name": "Tivoli",
+          "corrected_name": "Tivoli Gardens",
+          "coordinates": {
+            "latitude": 55.6756,
+            "longitude": 12.5663
+          }
+        },
+        {
+          "name": "Vesterbrogade",
+          "corrected_name": "Vesterbrogade",
+          "coordinates": {
+            "latitude": 55.6726,
+            "longitude": 12.5511
+          }
+        },
+        {
+          "name": "City Public Hostel Vesterbro Ungdomsgard",
+          "corrected_name": "Vesterbro Ungdomsgård (Youth Centre)",
+          "coordinates": {
+            "latitude": 55.6704,
+            "longitude": 12.5484
+          }
+        }
+      ]
+    },
+    {
+      "city": "Copenhagen",
+      "date": "July 29",
+      "activities": {
+        "morning": [
+          {
+            "name": "City Public Hostel Vesterbro Ungdomsgard",
+            "corrected_name": "Vesterbro Ungdomsgård (Youth Centre)",
+            "coordinates": {
+              "latitude": 55.6704,
+              "longitude": 12.5484
+            }
+          },
+          {
+            "name": "Vesterbrogade",
+            "corrected_name": "Vesterbrogade",
+            "coordinates": {
+              "latitude": 55.6726,
+              "longitude": 12.5511
+            }
+          },
+          {
+            "name": "Tivoli",
+            "corrected_name": "Tivoli Gardens",
+            "coordinates": {
+              "latitude": 55.6756,
+              "longitude": 12.5663
+            }
+          },
+          {
+            "name": "Radhus Pladsen",
+            "corrected_name": "Rådhuspladsen",
+            "coordinates": {
+              "latitude": 55.6763,
+              "longitude": 12.5684
+            }
+          },
+          {
+            "name": "Radhus",
+            "corrected_name": "Københavns Rådhus",
+            "coordinates": {
+              "latitude": 55.6762,
+              "longitude": 12.5681
+            }
+          },
+          {
+            "name": "Jens Olsens Verdensur",
+            "corrected_name": "Jens Olsens Verdensur (inside Copenhagen City Hall)",
+            "coordinates": {
+              "latitude": 55.6762,
+              "longitude": 12.5681
+            }
+          },
+          {
+            "name": "Gammel Strand",
+            "corrected_name": "Gammel Strand",
+            "coordinates": {
+              "latitude": 55.6775,
+              "longitude": 12.5786
+            }
+          },
+          {
+            "name": "Ostergade",
+            "corrected_name": "Østergade",
+            "coordinates": {
+              "latitude": 55.6787,
+              "longitude": 12.581
+            }
+          },
+          {
+            "name": "Kongens Nytorv",
+            "corrected_name": "Kongens Nytorv",
+            "coordinates": {
+              "latitude": 55.6791,
+              "longitude": 12.5855
+            }
+          },
+          {
+            "name": "Det Kongelige Teater",
+            "corrected_name": "Det Kongelige Teater (Royal Danish Theatre)",
+            "coordinates": {
+              "latitude": 55.6794,
+              "longitude": 12.5878
+            }
+          },
+          {
+            "name": "Niels Jules Gade",
+            "corrected_name": "Niels Juels Gade",
+            "coordinates": {
+              "latitude": 55.6783,
+              "longitude": 12.5901
+            }
+          },
+          {
+            "name": "Havnegade",
+            "corrected_name": "Havnegade",
+            "coordinates": {
+              "latitude": 55.6776,
+              "longitude": 12.591
+            }
+          },
+          {
+            "name": "Nyhavn",
+            "corrected_name": "Nyhavn",
+            "coordinates": {
+              "latitude": 55.6792,
+              "longitude": 12.5936
+            }
+          },
+          {
+            "name": "Badteatret",
+            "corrected_name": "Bådteatret",
+            "coordinates": {
+              "latitude": 55.6806,
+              "longitude": 12.5901
+            }
+          },
+          {
+            "name": "Bredgade",
+            "corrected_name": "Bredgade",
+            "coordinates": {
+              "latitude": 55.6836,
+              "longitude": 12.5909
+            }
+          },
+          {
+            "name": "Marmokirken (Frederiks Kirke)",
+            "corrected_name": "Marmorkirken (Frederik's Church)",
+            "coordinates": {
+              "latitude": 55.6865,
+              "longitude": 12.5891
+            }
+          },
+          {
+            "name": "Amalienbourg Slot",
+            "corrected_name": "Amalienborg Palace",
+            "coordinates": {
+              "latitude": 55.6844,
+              "longitude": 12.5936
+            }
+          },
+          {
+            "name": "Amalienhaven",
+            "corrected_name": "Amaliehaven",
+            "coordinates": {
+              "latitude": 55.685,
+              "longitude": 12.597
+            }
+          },
+          {
+            "name": "Larsens Plads",
+            "corrected_name": "Larsens Plads",
+            "coordinates": {
+              "latitude": 55.6859,
+              "longitude": 12.6006
+            }
+          },
+          {
+            "name": "Den Kongelige - Afstobningssamling",
+            "corrected_name": "Den Kongelige Afstøbningssamling (Royal Cast Collection)",
+            "coordinates": {
+              "latitude": 55.6888,
+              "longitude": 12.5982
+            }
+          },
+          {
+            "name": "St Albans Engelske Kirke",
+            "corrected_name": "St. Albani Kirke (St. Alban's English Church)",
+            "coordinates": {
+              "latitude": 55.6881,
+              "longitude": 12.5947
+            }
+          },
+          {
+            "name": "Den Lille Havfrue",
+            "corrected_name": "Den Lille Havfrue (The Little Mermaid)",
+            "coordinates": {
+              "latitude": 55.6887,
+              "longitude": 12.5997
+            }
+          },
+          {
+            "name": "Kastellet",
+            "corrected_name": "Kastellet (The Citadel)",
+            "coordinates": {
+              "latitude": 55.6893,
+              "longitude": 12.5925
+            }
+          },
+          {
+            "name": "Kastels Kirken",
+            "corrected_name": "Kastelskirken (Citadel Church)",
+            "coordinates": {
+              "latitude": 55.6883,
+              "longitude": 12.591
+            }
+          },
+          {
+            "name": "Langelinieparken",
+            "corrected_name": "Langelinie Park",
+            "coordinates": {
+              "latitude": 55.694,
+              "longitude": 12.601
+            }
+          },
+          {
+            "name": "Churchill Parken",
+            "corrected_name": "Churchillparken",
+            "coordinates": {
+              "latitude": 55.688,
+              "longitude": 12.595
+            }
+          },
+          {
+            "name": "Bredgade",
+            "corrected_name": "Bredgade",
+            "coordinates": {
+              "latitude": 55.6836,
+              "longitude": 12.5909
+            }
+          },
+          {
+            "name": "Kongens Nytorv",
+            "corrected_name": "Kongens Nytorv",
+            "coordinates": {
+              "latitude": 55.6791,
+              "longitude": 12.5855
+            }
+          },
+          {
+            "name": "Ostergade",
+            "corrected_name": "Østergade",
+            "coordinates": {
+              "latitude": 55.6787,
+              "longitude": 12.581
+            }
+          },
+          {
+            "name": "Amagertorv",
+            "corrected_name": "Amagertorv",
+            "coordinates": {
+              "latitude": 55.6778,
+              "longitude": 12.5759
+            }
+          },
+          {
+            "name": "Vimmel Skaftet",
+            "corrected_name": "Vimmelskaftet",
+            "coordinates": {
+              "latitude": 55.6775,
+              "longitude": 12.5719
+            }
+          },
+          {
+            "name": "Frederiksberggade",
+            "corrected_name": "Frederiksberggade",
+            "coordinates": {
+              "latitude": 55.6766,
+              "longitude": 12.5707
+            }
+          },
+          {
+            "name": "Radhus Pladsen",
+            "corrected_name": "Rådhuspladsen",
+            "coordinates": {
+              "latitude": 55.6763,
+              "longitude": 12.5684
+            }
+          },
+          {
+            "name": "Tivoli",
+            "corrected_name": "Tivoli Gardens",
+            "coordinates": {
+              "latitude": 55.6756,
+              "longitude": 12.5663
+            }
+          },
+          {
+            "name": "Vesterbrogade",
+            "corrected_name": "Vesterbrogade",
+            "coordinates": {
+              "latitude": 55.6726,
+              "longitude": 12.5511
+            }
+          },
+          {
+            "name": "City Public Hostel Vesterbro Ungdomsgard",
+            "corrected_name": "Vesterbro Ungdomsgård (Youth Centre)",
+            "coordinates": {
+              "latitude": 55.6704,
+              "longitude": 12.5484
+            }
+          }
+        ],
+        "afternoon": [
+          {
+            "name": "City Public Hostel Vesterbro Ungdomsgard",
+            "corrected_name": "Vesterbro Ungdomsgård (Youth Centre)",
+            "coordinates": {
+              "latitude": 55.6704,
+              "longitude": 12.5484
+            }
+          },
+          {
+            "name": "Vesterbrogade",
+            "corrected_name": "Vesterbrogade",
+            "coordinates": {
+              "latitude": 55.6726,
+              "longitude": 12.5511
+            }
+          },
+          {
+            "name": "Tivoli",
+            "corrected_name": "Tivoli Gardens",
+            "coordinates": {
+              "latitude": 55.6756,
+              "longitude": 12.5663
+            }
+          },
+          {
+            "name": "H.C. Andersens Boulevard",
+            "corrected_name": "H.C. Andersens Boulevard",
+            "coordinates": {
+              "latitude": 55.675,
+              "longitude": 12.565
+            }
+          },
+          {
+            "name": "Havneparken",
+            "corrected_name": "Havneparken (Harbor Park Area)",
+            "coordinates": {
+              "latitude": 55.666,
+              "longitude": 12.585
+            }
+          },
+          {
+            "name": "Stadsgraven",
+            "corrected_name": "Stadsgraven (City Moat)",
+            "coordinates": {
+              "latitude": 55.6667,
+              "longitude": 12.5932
+            }
+          },
+          {
+            "name": "Vor Frelsers Kirke",
+            "corrected_name": "Vor Frelsers Kirke (Church of Our Saviour)",
+            "coordinates": {
+              "latitude": 55.6738,
+              "longitude": 12.5918
+            }
+          },
+          {
+            "name": "Gammel Dok",
+            "corrected_name": "Gammel Dok Pakhus (Cultural Center)",
+            "coordinates": {
+              "latitude": 55.6736,
+              "longitude": 12.5958
+            }
+          },
+          {
+            "name": "Christianshavn",
+            "corrected_name": "Christianshavn (District)",
+            "coordinates": {
+              "latitude": 55.673,
+              "longitude": 12.595
+            }
+          },
+          {
+            "name": "Krovers Plads",
+            "corrected_name": "Krøyers Plads",
+            "coordinates": {
+              "latitude": 55.6749,
+              "longitude": 12.5982
+            }
+          },
+          {
+            "name": "Gronlanske Plads",
+            "corrected_name": "Grønlandske Plads",
+            "coordinates": {
+              "latitude": 55.6726,
+              "longitude": 12.598
+            }
+          },
+          {
+            "name": "Christianshavns Voldgade",
+            "corrected_name": "Christianshavns Voldgade",
+            "coordinates": {
+              "latitude": 55.6698,
+              "longitude": 12.5947
+            }
+          },
+          {
+            "name": "Christiania",
+            "corrected_name": "Freetown Christiania",
+            "coordinates": {
+              "latitude": 55.6738,
+              "longitude": 12.5996
+            }
+          },
+          {
+            "name": "Torvegade",
+            "corrected_name": "Torvegade",
+            "coordinates": {
+              "latitude": 55.6749,
+              "longitude": 12.5907
+            }
+          },
+          {
+            "name": "Knippelsbro",
+            "corrected_name": "Knippelsbro (Knippels Bridge)",
+            "coordinates": {
+              "latitude": 55.6756,
+              "longitude": 12.5878
+            }
+          },
+          {
+            "name": "Borsgade",
+            "corrected_name": "Børsgade",
+            "coordinates": {
+              "latitude": 55.6758,
+              "longitude": 12.5857
+            }
+          },
+          {
+            "name": "Hobro Plads",
+            "corrected_name": "Hobro Plads (unconfirmed in Copenhagen, using general area)",
+            "coordinates": {
+              "latitude": 55.678,
+              "longitude": 12.57
+            }
+          },
+          {
+            "name": "Kobmagergade",
+            "corrected_name": "Købmagergade",
+            "coordinates": {
+              "latitude": 55.6817,
+              "longitude": 12.5756
+            }
+          },
+          {
+            "name": "Kongens Have",
+            "corrected_name": "Kongens Have (King's Garden)",
+            "coordinates": {
+              "latitude": 55.684,
+              "longitude": 12.5787
+            }
+          },
+          {
+            "name": "Rosenborg Have",
+            "corrected_name": "Rosenborg Have (Rosenborg Garden)",
+            "coordinates": {
+              "latitude": 55.684,
+              "longitude": 12.5787
+            }
+          },
+          {
+            "name": "Gothersgade",
+            "corrected_name": "Gothersgade",
+            "coordinates": {
+              "latitude": 55.6848,
+              "longitude": 12.578
+            }
+          },
+          {
+            "name": "Kongens Nytorv",
+            "corrected_name": "Kongens Nytorv",
+            "coordinates": {
+              "latitude": 55.6791,
+              "longitude": 12.5855
+            }
+          },
+          {
+            "name": "Ostergade",
+            "corrected_name": "Østergade",
+            "coordinates": {
+              "latitude": 55.6787,
+              "longitude": 12.581
+            }
+          },
+          {
+            "name": "Amagertorv",
+            "corrected_name": "Amagertorv",
+            "coordinates": {
+              "latitude": 55.6778,
+              "longitude": 12.5759
+            }
+          },
+          {
+            "name": "Vimmel Skaftet",
+            "corrected_name": "Vimmelskaftet",
+            "coordinates": {
+              "latitude": 55.6775,
+              "longitude": 12.5719
+            }
+          },
+          {
+            "name": "Frederiksberggade",
+            "corrected_name": "Frederiksberggade",
+            "coordinates": {
+              "latitude": 55.6766,
+              "longitude": 12.5707
+            }
+          },
+          {
+            "name": "Radhus Pladsen",
+            "corrected_name": "Rådhuspladsen",
+            "coordinates": {
+              "latitude": 55.6763,
+              "longitude": 12.5684
+            }
+          },
+          {
+            "name": "Tivoli",
+            "corrected_name": "Tivoli Gardens",
+            "coordinates": {
+              "latitude": 55.6756,
+              "longitude": 12.5663
+            }
+          },
+          {
+            "name": "Vesterbrogade",
+            "corrected_name": "Vesterbrogade",
+            "coordinates": {
+              "latitude": 55.6726,
+              "longitude": 12.5511
+            }
+          },
+          {
+            "name": "City Public Hostel Vesterbro Ungdomsgard",
+            "corrected_name": "Vesterbro Ungdomsgård (Youth Centre)",
+            "coordinates": {
+              "latitude": 55.6704,
+              "longitude": 12.5484
+            }
+          }
+        ]
+      }
+    },
+    {
+      "city": "Hamburg",
+      "date": "July 30",
+      "activities": [
+        {
+          "name": "Jugendherberge Auf dem Stintfang",
+          "corrected_name": "Jugendherberge Hamburg Stintfang",
+          "coordinates": {
+            "latitude": 53.5469,
+            "longitude": 9.9701
+          }
+        },
+        {
+          "name": "Baumwall",
+          "corrected_name": "Baumwall",
+          "coordinates": {
+            "latitude": 53.5458,
+            "longitude": 9.9845
+          }
+        },
+        {
+          "name": "Deichstrasse",
+          "corrected_name": "Deichstraße",
+          "coordinates": {
+            "latitude": 53.5466,
+            "longitude": 9.9868
+          }
+        },
+        {
+          "name": "St Katharinen Church",
+          "corrected_name": "Hauptkirche St. Katharinen",
+          "coordinates": {
+            "latitude": 53.5478,
+            "longitude": 9.9897
+          }
+        },
+        {
+          "name": "Ostweststrasse",
+          "corrected_name": "Ost-West-Straße (now Willy-Brandt-Straße/Ludwig-Erhard-Straße)",
+          "coordinates": {
+            "latitude": 53.5492,
+            "longitude": 9.9871
+          }
+        },
+        {
+          "name": "St Nicolai (spire)",
+          "corrected_name": "Mahnmal St. Nikolai (St. Nikolai Memorial)",
+          "coordinates": {
+            "latitude": 53.5499,
+            "longitude": 9.9882
+          }
+        },
+        {
+          "name": "Domstrasse",
+          "corrected_name": "Domstraße",
+          "coordinates": {
+            "latitude": 53.5504,
+            "longitude": 9.9912
+          }
+        },
+        {
+          "name": "Chilehaus",
+          "corrected_name": "Chilehaus",
+          "coordinates": {
+            "latitude": 53.5499,
+            "longitude": 10.0016
+          }
+        },
+        {
+          "name": "Messberg",
+          "corrected_name": "Meßberg",
+          "coordinates": {
+            "latitude": 53.549,
+            "longitude": 10.003
+          }
+        },
+        {
+          "name": "Alter Wandrahm",
+          "corrected_name": "Alter Wandrahm",
+          "coordinates": {
+            "latitude": 53.5467,
+            "longitude": 9.9961
+          }
+        },
+        {
+          "name": "Neuer Wandrahm",
+          "corrected_name": "Neuer Wandrahm",
+          "coordinates": {
+            "latitude": 53.5478,
+            "longitude": 9.9968
+          }
+        },
+        {
+          "name": "Free Port Warehouse",
+          "corrected_name": "Speicherstadt (Warehouse District)",
+          "coordinates": {
+            "latitude": 53.545,
+            "longitude": 9.992
+          }
+        },
+        {
+          "name": "Miniatur Wunderland and The Hamburg Dungeon",
+          "corrected_name": "Miniatur Wunderland",
+          "coordinates": {
+            "latitude": 53.545,
+            "longitude": 9.9882
+          }
+        },
+        {
+          "name": "Baumwall",
+          "corrected_name": "Baumwall",
+          "coordinates": {
+            "latitude": 53.5458,
+            "longitude": 9.9845
+          }
+        },
+        {
+          "name": "Old Elbe Tunnel",
+          "corrected_name": "Alter Elbtunnel",
+          "coordinates": {
+            "latitude": 53.5457,
+            "longitude": 9.9734
+          }
+        },
+        {
+          "name": "Fischmarkt",
+          "corrected_name": "Altonaer Fischmarkt",
+          "coordinates": {
+            "latitude": 53.542,
+            "longitude": 9.9546
+          }
+        },
+        {
+          "name": "Reeperbahn",
+          "corrected_name": "Reeperbahn",
+          "coordinates": {
+            "latitude": 53.5484,
+            "longitude": 9.9675
+          }
+        },
+        {
+          "name": "St Pauli-Landungsbr.",
+          "corrected_name": "St. Pauli-Landungsbrücken",
+          "coordinates": {
+            "latitude": 53.5463,
+            "longitude": 9.9682
+          }
+        },
+        {
+          "name": "Jugendherberge Auf dem Stintfang",
+          "corrected_name": "Jugendherberge Hamburg Stintfang",
+          "coordinates": {
+            "latitude": 53.5469,
+            "longitude": 9.9701
+          }
+        }
+      ]
+    },
+    {
+      "city": "Berlin",
+      "date": "July 31",
+      "activities": [
+        {
+          "name": "Westend",
+          "corrected_name": "Westend (Berlin District)",
+          "coordinates": {
+            "latitude": 52.51,
+            "longitude": 13.26
+          }
+        },
+        {
+          "name": "Spandauer Damm",
+          "corrected_name": "Spandauer Damm",
+          "coordinates": {
+            "latitude": 52.5204,
+            "longitude": 13.2985
+          }
+        },
+        {
+          "name": "Schloss Charlottenbourg",
+          "corrected_name": "Schloss Charlottenburg",
+          "coordinates": {
+            "latitude": 52.5205,
+            "longitude": 13.2959
+          }
+        },
+        {
+          "name": "Schlossgarten",
+          "corrected_name": "Schlossgarten Charlottenburg",
+          "coordinates": {
+            "latitude": 52.5218,
+            "longitude": 13.2905
+          }
+        },
+        {
+          "name": "Karpfenteich",
+          "corrected_name": "Karpfenteich (Charlottenburg Palace Garden)",
+          "coordinates": {
+            "latitude": 52.519,
+            "longitude": 13.284
+          }
+        },
+        {
+          "name": "Spree",
+          "corrected_name": "Spree River (Berlin)",
+          "coordinates": {
+            "latitude": 52.518,
+            "longitude": 13.298
+          }
+        },
+        {
+          "name": "Otto Suhr",
+          "corrected_name": "Otto-Suhr-Allee",
+          "coordinates": {
+            "latitude": 52.52,
+            "longitude": 13.315
+          }
+        },
+        {
+          "name": "Ernest Reuter Plazt",
+          "corrected_name": "Ernst-Reuter-Platz",
+          "coordinates": {
+            "latitude": 52.5152,
+            "longitude": 13.3228
+          }
+        },
+        {
+          "name": "Universität",
+          "corrected_name": "Technische Universität Berlin",
+          "coordinates": {
+            "latitude": 52.5126,
+            "longitude": 13.3248
+          }
+        },
+        {
+          "name": "Charlottenburger Tor",
+          "corrected_name": "Charlottenburger Tor",
+          "coordinates": {
+            "latitude": 52.5125,
+            "longitude": 13.3425
+          }
+        },
+        {
+          "name": "Tiergarten",
+          "corrected_name": "Großer Tiergarten",
+          "coordinates": {
+            "latitude": 52.514,
+            "longitude": 13.355
+          }
+        },
+        {
+          "name": "Oswald Schumann Platz",
+          "corrected_name": "Oswald-Schumann-Platz (likely a small square, using general area)",
+          "coordinates": {
+            "latitude": 52.515,
+            "longitude": 13.35
+          }
+        },
+        {
+          "name": "Grosser Stern",
+          "corrected_name": "Großer Stern",
+          "coordinates": {
+            "latitude": 52.5143,
+            "longitude": 13.3508
+          }
+        },
+        {
+          "name": "Siegessäule",
+          "corrected_name": "Siegessäule",
+          "coordinates": {
+            "latitude": 52.5144,
+            "longitude": 13.3501
+          }
+        },
+        {
+          "name": "Neuer See",
+          "corrected_name": "Neuer See (Tiergarten)",
+          "coordinates": {
+            "latitude": 52.5085,
+            "longitude": 13.339
+          }
+        },
+        {
+          "name": "Landwehrkanal",
+          "corrected_name": "Landwehrkanal",
+          "coordinates": {
+            "latitude": 52.503,
+            "longitude": 13.35
+          }
+        },
+        {
+          "name": "Junendsästehaus",
+          "corrected_name": "Jugendgästehaus Berlin (general area)",
+          "coordinates": {
+            "latitude": 52.508,
+            "longitude": 13.33
+          }
+        }
+      ]
+    },
+    {
+      "city": "Berlin",
+      "date": "August 1",
+      "activities": [
+        {
+          "name": "Alexander Platz",
+          "corrected_name": "Alexanderplatz",
+          "coordinates": {
+            "latitude": 52.5219,
+            "longitude": 13.4137
+          }
+        },
+        {
+          "name": "Fernsehturm",
+          "corrected_name": "Berliner Fernsehturm",
+          "coordinates": {
+            "latitude": 52.5208,
+            "longitude": 13.4094
+          }
+        },
+        {
+          "name": "Rathaus",
+          "corrected_name": "Rotes Rathaus",
+          "coordinates": {
+            "latitude": 52.5188,
+            "longitude": 13.4093
+          }
+        },
+        {
+          "name": "Nkolaiviertel",
+          "corrected_name": "Nikolaiviertel",
+          "coordinates": {
+            "latitude": 52.5168,
+            "longitude": 13.4079
+          }
+        },
+        {
+          "name": "Haus der Dt. Wirtschaft",
+          "corrected_name": "Haus der Deutschen Wirtschaft",
+          "coordinates": {
+            "latitude": 52.5168,
+            "longitude": 13.393
+          }
+        },
+        {
+          "name": "Berliner Stadt bibliothek",
+          "corrected_name": "Zentral- und Landesbibliothek Berlin (Berliner Stadtbibliothek)",
+          "coordinates": {
+            "latitude": 52.5147,
+            "longitude": 13.4014
+          }
+        },
+        {
+          "name": "Museumsinsel",
+          "corrected_name": "Museumsinsel",
+          "coordinates": {
+            "latitude": 52.521,
+            "longitude": 13.398
+          }
+        },
+        {
+          "name": "Berliner Dom",
+          "corrected_name": "Berliner Dom",
+          "coordinates": {
+            "latitude": 52.519,
+            "longitude": 13.4011
+          }
+        },
+        {
+          "name": "Lustgarten",
+          "corrected_name": "Lustgarten",
+          "coordinates": {
+            "latitude": 52.5189,
+            "longitude": 13.3995
+          }
+        },
+        {
+          "name": "Altes Museum",
+          "corrected_name": "Altes Museum",
+          "coordinates": {
+            "latitude": 52.5186,
+            "longitude": 13.399
+          }
+        },
+        {
+          "name": "Alte National Galerie",
+          "corrected_name": "Alte Nationalgalerie",
+          "coordinates": {
+            "latitude": 52.5218,
+            "longitude": 13.4005
+          }
+        },
+        {
+          "name": "Pergamon Museum",
+          "corrected_name": "Pergamonmuseum",
+          "coordinates": {
+            "latitude": 52.5228,
+            "longitude": 13.3973
+          }
+        },
+        {
+          "name": "Bode Museum",
+          "corrected_name": "Bode-Museum",
+          "coordinates": {
+            "latitude": 52.5238,
+            "longitude": 13.396
+          }
+        },
+        {
+          "name": "Histro. Mus.",
+          "corrected_name": "Deutsches Historisches Museum",
+          "coordinates": {
+            "latitude": 52.5178,
+            "longitude": 13.3965
+          }
+        },
+        {
+          "name": "Unter den Linden",
+          "corrected_name": "Unter den Linden",
+          "coordinates": {
+            "latitude": 52.5173,
+            "longitude": 13.3854
+          }
+        },
+        {
+          "name": "Kath. Kirche",
+          "corrected_name": "St. Hedwigs-Kathedrale (Catholic Church)",
+          "coordinates": {
+            "latitude": 52.516,
+            "longitude": 13.3942
+          }
+        },
+        {
+          "name": "Franz. Dom",
+          "corrected_name": "Französischer Dom",
+          "coordinates": {
+            "latitude": 52.5135,
+            "longitude": 13.3923
+          }
+        },
+        {
+          "name": "Gendarmentmarkt",
+          "corrected_name": "Gendarmenmarkt",
+          "coordinates": {
+            "latitude": 52.5135,
+            "longitude": 13.3926
+          }
+        },
+        {
+          "name": "Konzerthas",
+          "corrected_name": "Konzerthaus Berlin",
+          "coordinates": {
+            "latitude": 52.5134,
+            "longitude": 13.3934
+          }
+        },
+        {
+          "name": "Dt. Dom",
+          "corrected_name": "Deutscher Dom",
+          "coordinates": {
+            "latitude": 52.5137,
+            "longitude": 13.3918
+          }
+        },
+        {
+          "name": "Bundesmin. Der Justiz",
+          "corrected_name": "Bundesministerium der Justiz",
+          "coordinates": {
+            "latitude": 52.512,
+            "longitude": 13.3855
+          }
+        },
+        {
+          "name": "Friedrichstr.",
+          "corrected_name": "Friedrichstraße",
+          "coordinates": {
+            "latitude": 52.515,
+            "longitude": 13.389
+          }
+        },
+        {
+          "name": "Haus am Checkpoint Charlie",
+          "corrected_name": "Mauermuseum – Haus am Checkpoint Charlie",
+          "coordinates": {
+            "latitude": 52.5074,
+            "longitude": 13.3905
+          }
+        },
+        {
+          "name": "Mauermuseum",
+          "corrected_name": "Mauermuseum (Wall Museum)",
+          "coordinates": {
+            "latitude": 52.5074,
+            "longitude": 13.3905
+          }
+        },
+        {
+          "name": "Topografie des Terrors",
+          "corrected_name": "Topographie des Terrors",
+          "coordinates": {
+            "latitude": 52.5065,
+            "longitude": 13.3878
+          }
+        },
+        {
+          "name": "Potsdamer Platz",
+          "corrected_name": "Potsdamer Platz",
+          "coordinates": {
+            "latitude": 52.5097,
+            "longitude": 13.3768
+          }
+        },
+        {
+          "name": "Sony",
+          "corrected_name": "Sony Center",
+          "coordinates": {
+            "latitude": 52.5097,
+            "longitude": 13.3761
+          }
+        },
+        {
+          "name": "Filmmuseum Berlin",
+          "corrected_name": "Deutsche Kinemathek – Museum für Film und Fernsehen (Filmmuseum Berlin)",
+          "coordinates": {
+            "latitude": 52.5093,
+            "longitude": 13.3756
+          }
+        },
+        {
+          "name": "Branderbuger Tor",
+          "corrected_name": "Brandenburger Tor",
+          "coordinates": {
+            "latitude": 52.5163,
+            "longitude": 13.3777
+          }
+        },
+        {
+          "name": "Deutscher Bundestag",
+          "corrected_name": "Reichstagsgebäude (Deutscher Bundestag)",
+          "coordinates": {
+            "latitude": 52.5186,
+            "longitude": 13.3757
+          }
+        },
+        {
+          "name": "Tiergarten",
+          "corrected_name": "Großer Tiergarten",
+          "coordinates": {
+            "latitude": 52.514,
+            "longitude": 13.355
+          }
+        },
+        {
+          "name": "Haus der Kulturen der Welt",
+          "corrected_name": "Haus der Kulturen der Welt",
+          "coordinates": {
+            "latitude": 52.5188,
+            "longitude": 13.3662
+          }
+        },
+        {
+          "name": "Bellevue",
+          "corrected_name": "Schloss Bellevue",
+          "coordinates": {
+            "latitude": 52.5218,
+            "longitude": 13.361
+          }
+        }
+      ]
+    },
+    {
+      "city": "Potsdam",
+      "date": "August 2",
+      "activities": [
+        {
+          "name": "Park Sanssouci",
+          "corrected_name": "Park Sanssouci",
+          "coordinates": {
+            "latitude": 52.404,
+            "longitude": 13.04
+          }
+        },
+        {
+          "name": "Palacio de Charlottenhof",
+          "corrected_name": "Schloss Charlottenhof",
+          "coordinates": {
+            "latitude": 52.3996,
+            "longitude": 13.0336
+          }
+        },
+        {
+          "name": "Baños Romanos",
+          "corrected_name": "Römische Bäder",
+          "coordinates": {
+            "latitude": 52.4019,
+            "longitude": 13.0315
+          }
+        },
+        {
+          "name": "Casa China",
+          "corrected_name": "Chinesisches Haus",
+          "coordinates": {
+            "latitude": 52.4053,
+            "longitude": 13.036
+          }
+        },
+        {
+          "name": "Molino de Viento Histórico",
+          "corrected_name": "Historische Mühle von Sanssouci",
+          "coordinates": {
+            "latitude": 52.4072,
+            "longitude": 13.037
+          }
+        },
+        {
+          "name": "Palacio de Sanssouci",
+          "corrected_name": "Schloss Sanssouci",
+          "coordinates": {
+            "latitude": 52.4073,
+            "longitude": 13.037
+          }
+        },
+        {
+          "name": "Palacio de “Las Camaras Nuevas”",
+          "corrected_name": "Neue Kammern (New Chambers Palace)",
+          "coordinates": {
+            "latitude": 52.4076,
+            "longitude": 13.0346
+          }
+        },
+        {
+          "name": "Palacio de Invernadero de Naranjos",
+          "corrected_name": "Orangerieschloss",
+          "coordinates": {
+            "latitude": 52.4093,
+            "longitude": 13.0232
+          }
+        },
+        {
+          "name": "Casa de los Dragones",
+          "corrected_name": "Drachenhaus",
+          "coordinates": {
+            "latitude": 52.4116,
+            "longitude": 13.034
+          }
+        },
+        {
+          "name": "Belvedere",
+          "corrected_name": "Belvedere auf dem Klausberg",
+          "coordinates": {
+            "latitude": 52.4109,
+            "longitude": 13.0298
+          }
+        },
+        {
+          "name": "Monte “Klausberg”",
+          "corrected_name": "Klausberg",
+          "coordinates": {
+            "latitude": 52.4109,
+            "longitude": 13.0298
+          }
+        },
+        {
+          "name": "Palacio Nuevo de Sanssouci",
+          "corrected_name": "Neues Palais (Sanssouci)",
+          "coordinates": {
+            "latitude": 52.4037,
+            "longitude": 12.9996
+          }
+        },
+        {
+          "name": "Park Sanssouci",
+          "corrected_name": "Park Sanssouci",
+          "coordinates": {
+            "latitude": 52.404,
+            "longitude": 13.04
+          }
+        }
+      ]
+    },
+    {
+      "city": "Dresden",
+      "date": "August 3",
+      "activities": [
+        {
+          "name": "Junendsästehaus Dresden",
+          "corrected_name": "Jugendherberge Dresden (Youth Hostel Dresden)",
+          "coordinates": {
+            "latitude": 51.0427,
+            "longitude": 13.7259
+          }
+        },
+        {
+          "name": "Postplatz",
+          "corrected_name": "Postplatz",
+          "coordinates": {
+            "latitude": 51.0503,
+            "longitude": 13.7314
+          }
+        },
+        {
+          "name": "Zwinger",
+          "corrected_name": "Zwinger (Dresden)",
+          "coordinates": {
+            "latitude": 51.052,
+            "longitude": 13.7351
+          }
+        },
+        {
+          "name": "Zwingerteich",
+          "corrected_name": "Zwingerteich (Zwinger Pond)",
+          "coordinates": {
+            "latitude": 51.0515,
+            "longitude": 13.734
+          }
+        },
+        {
+          "name": "Theaterplatz",
+          "corrected_name": "Theaterplatz",
+          "coordinates": {
+            "latitude": 51.0534,
+            "longitude": 13.7371
+          }
+        },
+        {
+          "name": "Semperoper",
+          "corrected_name": "Semperoper",
+          "coordinates": {
+            "latitude": 51.0531,
+            "longitude": 13.7379
+          }
+        },
+        {
+          "name": "Hofkirche",
+          "corrected_name": "Hofkirche (Catholic Cathedral of the Holy Trinity)",
+          "coordinates": {
+            "latitude": 51.0534,
+            "longitude": 13.7388
+          }
+        },
+        {
+          "name": "Schlossplatz",
+          "corrected_name": "Schlossplatz (Dresden)",
+          "coordinates": {
+            "latitude": 51.052,
+            "longitude": 13.7388
+          }
+        },
+        {
+          "name": "Residenz-schloss",
+          "corrected_name": "Residenzschloss (Dresden Royal Palace)",
+          "coordinates": {
+            "latitude": 51.0521,
+            "longitude": 13.7374
+          }
+        },
+        {
+          "name": "Städehaus",
+          "corrected_name": "Ständehaus (Saxon Parliament Building)",
+          "coordinates": {
+            "latitude": 51.0543,
+            "longitude": 13.74
+          }
+        },
+        {
+          "name": "Elbe",
+          "corrected_name": "Elbe River (Dresden)",
+          "coordinates": {
+            "latitude": 51.058,
+            "longitude": 13.74
+          }
+        },
+        {
+          "name": "Brühlsche Terrasse",
+          "corrected_name": "Brühlsche Terrasse",
+          "coordinates": {
+            "latitude": 51.0538,
+            "longitude": 13.7412
+          }
+        },
+        {
+          "name": "Kunst-akademie",
+          "corrected_name": "Kunstakademie (Dresden Academy of Fine Arts)",
+          "coordinates": {
+            "latitude": 51.053,
+            "longitude": 13.742
+          }
+        },
+        {
+          "name": "Brühlscher Garten",
+          "corrected_name": "Brühlscher Garten",
+          "coordinates": {
+            "latitude": 51.0535,
+            "longitude": 13.744
+          }
+        },
+        {
+          "name": "Albertinum",
+          "corrected_name": "Albertinum",
+          "coordinates": {
+            "latitude": 51.0529,
+            "longitude": 13.7423
+          }
+        },
+        {
+          "name": "Frauenkirche",
+          "corrected_name": "Frauenkirche (Dresden)",
+          "coordinates": {
+            "latitude": 51.0519,
+            "longitude": 13.7416
+          }
+        },
+        {
+          "name": "Neumarkt",
+          "corrected_name": "Neumarkt (Dresden)",
+          "coordinates": {
+            "latitude": 51.0518,
+            "longitude": 13.7417
+          }
+        },
+        {
+          "name": "Johanneum",
+          "corrected_name": "Johanneum (Transport Museum)",
+          "coordinates": {
+            "latitude": 51.0514,
+            "longitude": 13.7408
+          }
+        },
+        {
+          "name": "Kulturpalast",
+          "corrected_name": "Kulturpalast",
+          "coordinates": {
+            "latitude": 51.0494,
+            "longitude": 13.7389
+          }
+        },
+        {
+          "name": "Altmarkt",
+          "corrected_name": "Altmarkt (Dresden)",
+          "coordinates": {
+            "latitude": 51.0491,
+            "longitude": 13.7371
+          }
+        },
+        {
+          "name": "Kreuzkirche",
+          "corrected_name": "Kreuzkirche (Dresden)",
+          "coordinates": {
+            "latitude": 51.0478,
+            "longitude": 13.7376
+          }
+        },
+        {
+          "name": "Rathaus",
+          "corrected_name": "Dresdner Rathaus",
+          "coordinates": {
+            "latitude": 51.0468,
+            "longitude": 13.7388
+          }
+        },
+        {
+          "name": "Rathausplatz",
+          "corrected_name": "Rathausplatz (Dresden)",
+          "coordinates": {
+            "latitude": 51.0468,
+            "longitude": 13.7388
+          }
+        },
+        {
+          "name": "Frauenkirche",
+          "corrected_name": "Frauenkirche (Dresden)",
+          "coordinates": {
+            "latitude": 51.0519,
+            "longitude": 13.7416
+          }
+        },
+        {
+          "name": "Brühlsche Terrasse",
+          "corrected_name": "Brühlsche Terrasse",
+          "coordinates": {
+            "latitude": 51.0538,
+            "longitude": 13.7412
+          }
+        },
+        {
+          "name": "Augustusbrücke",
+          "corrected_name": "Augustusbrücke",
+          "coordinates": {
+            "latitude": 51.056,
+            "longitude": 13.7397
+          }
+        },
+        {
+          "name": "Elbe",
+          "corrected_name": "Elbe River (Dresden)",
+          "coordinates": {
+            "latitude": 51.058,
+            "longitude": 13.74
+          }
+        },
+        {
+          "name": "Goldener Reiter",
+          "corrected_name": "Goldener Reiter",
+          "coordinates": {
+            "latitude": 51.0592,
+            "longitude": 13.741
+          }
+        },
+        {
+          "name": "Dreiköningskirche",
+          "corrected_name": "Dreikönigskirche",
+          "coordinates": {
+            "latitude": 51.0612,
+            "longitude": 13.74
+          }
+        },
+        {
+          "name": "Japanisches Palais",
+          "corrected_name": "Japanisches Palais",
+          "coordinates": {
+            "latitude": 51.0622,
+            "longitude": 13.7402
+          }
+        },
+        {
+          "name": "Goldener Reiter",
+          "corrected_name": "Goldener Reiter",
+          "coordinates": {
+            "latitude": 51.0592,
+            "longitude": 13.741
+          }
+        },
+        {
+          "name": "Blockhaus",
+          "corrected_name": "Blockhaus (Dresden)",
+          "coordinates": {
+            "latitude": 51.0581,
+            "longitude": 13.7406
+          }
+        },
+        {
+          "name": "Augustusbrücke",
+          "corrected_name": "Augustusbrücke",
+          "coordinates": {
+            "latitude": 51.056,
+            "longitude": 13.7397
+          }
+        },
+        {
+          "name": "Elbe",
+          "corrected_name": "Elbe River (Dresden)",
+          "coordinates": {
+            "latitude": 51.058,
+            "longitude": 13.74
+          }
+        },
+        {
+          "name": "Schlossplatz",
+          "corrected_name": "Schlossplatz (Dresden)",
+          "coordinates": {
+            "latitude": 51.052,
+            "longitude": 13.7388
+          }
+        },
+        {
+          "name": "Residenz-schloss",
+          "corrected_name": "Residenzschloss (Dresden Royal Palace)",
+          "coordinates": {
+            "latitude": 51.0521,
+            "longitude": 13.7374
+          }
+        },
+        {
+          "name": "Taschenberg Palais",
+          "corrected_name": "Taschenbergpalais",
+          "coordinates": {
+            "latitude": 51.0519,
+            "longitude": 13.7358
+          }
+        },
+        {
+          "name": "Dippoldiswalder Platz",
+          "corrected_name": "Dippoldiswalder Platz",
+          "coordinates": {
+            "latitude": 51.0468,
+            "longitude": 13.734
+          }
+        },
+        {
+          "name": "Altmarkt Galerie",
+          "corrected_name": "Altmarkt-Galerie",
+          "coordinates": {
+            "latitude": 51.0494,
+            "longitude": 13.7352
+          }
+        },
+        {
+          "name": "Postplatz",
+          "corrected_name": "Postplatz",
+          "coordinates": {
+            "latitude": 51.0503,
+            "longitude": 13.7314
+          }
+        },
+        {
+          "name": "Junendsästehaus Dresden",
+          "corrected_name": "Jugendherberge Dresden (Youth Hostel Dresden)",
+          "coordinates": {
+            "latitude": 51.0427,
+            "longitude": 13.7259
+          }
+        }
+      ]
+    },
+    {
+      "city": "Munich",
+      "date": "August 4",
+      "activities": [
+        {
+          "name": "Junendsästehaus",
+          "corrected_name": "Jugendherberge München City",
+          "coordinates": {
+            "latitude": 48.1408,
+            "longitude": 11.554
+          }
+        },
+        {
+          "name": "Justizpalast",
+          "corrected_name": "Justizpalast (Munich)",
+          "coordinates": {
+            "latitude": 48.1396,
+            "longitude": 11.5641
+          }
+        },
+        {
+          "name": "Karlsplatz",
+          "corrected_name": "Karlsplatz (Stachus)",
+          "coordinates": {
+            "latitude": 48.1388,
+            "longitude": 11.5658
+          }
+        },
+        {
+          "name": "Karlstor",
+          "corrected_name": "Karlstor",
+          "coordinates": {
+            "latitude": 48.1386,
+            "longitude": 11.5663
+          }
+        },
+        {
+          "name": "Neuhauser Str.",
+          "corrected_name": "Neuhauser Straße",
+          "coordinates": {
+            "latitude": 48.1382,
+            "longitude": 11.571
+          }
+        },
+        {
+          "name": "Michaelskirche",
+          "corrected_name": "St. Michael (Munich)",
+          "coordinates": {
+            "latitude": 48.1387,
+            "longitude": 11.5732
+          }
+        },
+        {
+          "name": "Kaufingerstr.",
+          "corrected_name": "Kaufingerstraße",
+          "coordinates": {
+            "latitude": 48.1378,
+            "longitude": 11.5746
+          }
+        },
+        {
+          "name": "Frauenkirche",
+          "corrected_name": "Frauenkirche (Munich Cathedral)",
+          "coordinates": {
+            "latitude": 48.1386,
+            "longitude": 11.5759
+          }
+        },
+        {
+          "name": "Marienplatz",
+          "corrected_name": "Marienplatz",
+          "coordinates": {
+            "latitude": 48.1373,
+            "longitude": 11.5756
+          }
+        },
+        {
+          "name": "Neues Rathaus",
+          "corrected_name": "Neues Rathaus (Munich)",
+          "coordinates": {
+            "latitude": 48.1374,
+            "longitude": 11.5758
+          }
+        },
+        {
+          "name": "Altes Rathaus",
+          "corrected_name": "Altes Rathaus (Munich)",
+          "coordinates": {
+            "latitude": 48.1374,
+            "longitude": 11.5765
+          }
+        },
+        {
+          "name": "Heiliggeistkirche",
+          "corrected_name": "Heiliggeistkirche (Munich)",
+          "coordinates": {
+            "latitude": 48.1368,
+            "longitude": 11.5786
+          }
+        },
+        {
+          "name": "St. Peter",
+          "corrected_name": "St. Peter's Church (Munich)",
+          "coordinates": {
+            "latitude": 48.1371,
+            "longitude": 11.5767
+          }
+        },
+        {
+          "name": "Marienplatz",
+          "corrected_name": "Marienplatz",
+          "coordinates": {
+            "latitude": 48.1373,
+            "longitude": 11.5756
+          }
+        },
+        {
+          "name": "Marienhof",
+          "corrected_name": "Marienhof",
+          "coordinates": {
+            "latitude": 48.1374,
+            "longitude": 11.5765
+          }
+        },
+        {
+          "name": "Promenade Platz",
+          "corrected_name": "Promenadeplatz",
+          "coordinates": {
+            "latitude": 48.1384,
+            "longitude": 11.5721
+          }
+        },
+        {
+          "name": "Derifaltigkeitskirche",
+          "corrected_name": "Dreifaltigkeitskirche (Munich)",
+          "coordinates": {
+            "latitude": 48.1402,
+            "longitude": 11.5724
+          }
+        },
+        {
+          "name": "Erzbisch Palais",
+          "corrected_name": "Erzbischöfliches Palais (Archbishop's Palace)",
+          "coordinates": {
+            "latitude": 48.1387,
+            "longitude": 11.5746
+          }
+        },
+        {
+          "name": "Preysing Palais",
+          "corrected_name": "Palais Preysing",
+          "coordinates": {
+            "latitude": 48.1388,
+            "longitude": 11.5779
+          }
+        },
+        {
+          "name": "Theatinerkirche",
+          "corrected_name": "Theatinerkirche",
+          "coordinates": {
+            "latitude": 48.1415,
+            "longitude": 11.5773
+          }
+        },
+        {
+          "name": "Feldherrnhalle",
+          "corrected_name": "Feldherrnhalle",
+          "coordinates": {
+            "latitude": 48.1417,
+            "longitude": 11.5771
+          }
+        },
+        {
+          "name": "Residenz",
+          "corrected_name": "Münchner Residenz",
+          "coordinates": {
+            "latitude": 48.1396,
+            "longitude": 11.5785
+          }
+        },
+        {
+          "name": "Kaiserhof",
+          "corrected_name": "Kaiserhof (Residenz, Munich)",
+          "coordinates": {
+            "latitude": 48.1407,
+            "longitude": 11.5786
+          }
+        },
+        {
+          "name": "Max Joseph Platz",
+          "corrected_name": "Max-Joseph-Platz",
+          "coordinates": {
+            "latitude": 48.1387,
+            "longitude": 11.5794
+          }
+        },
+        {
+          "name": "Residenz Theater",
+          "corrected_name": "Residenztheater",
+          "coordinates": {
+            "latitude": 48.1395,
+            "longitude": 11.5802
+          }
+        },
+        {
+          "name": "National Theater",
+          "corrected_name": "Nationaltheater München",
+          "coordinates": {
+            "latitude": 48.1396,
+            "longitude": 11.5804
+          }
+        },
+        {
+          "name": "Hofgarten",
+          "corrected_name": "Hofgarten (Munich)",
+          "coordinates": {
+            "latitude": 48.1423,
+            "longitude": 11.579
+          }
+        },
+        {
+          "name": "Prinz Carl Palais",
+          "corrected_name": "Prinz-Carl-Palais",
+          "coordinates": {
+            "latitude": 48.1423,
+            "longitude": 11.5828
+          }
+        },
+        {
+          "name": "Englischer Garten",
+          "corrected_name": "Englischer Garten (English Garden)",
+          "coordinates": {
+            "latitude": 48.148,
+            "longitude": 11.585
+          }
+        },
+        {
+          "name": "Universitat",
+          "corrected_name": "Ludwig-Maximilians-Universität München",
+          "coordinates": {
+            "latitude": 48.1475,
+            "longitude": 11.5802
+          }
+        },
+        {
+          "name": "Ludwigskirche",
+          "corrected_name": "Ludwigskirche",
+          "coordinates": {
+            "latitude": 48.1485,
+            "longitude": 11.5808
+          }
+        },
+        {
+          "name": "Bayerische Staatsbibliothek",
+          "corrected_name": "Bayerische Staatsbibliothek",
+          "coordinates": {
+            "latitude": 48.1489,
+            "longitude": 11.581
+          }
+        },
+        {
+          "name": "Bayer Haupt Staatsarchiv",
+          "corrected_name": "Bayerisches Hauptstaatsarchiv",
+          "coordinates": {
+            "latitude": 48.1458,
+            "longitude": 11.5645
+          }
+        },
+        {
+          "name": "Siemens Forum",
+          "corrected_name": "SiemensForum (general area, if specific building is gone)",
+          "coordinates": {
+            "latitude": 48.147,
+            "longitude": 11.559
+          }
+        },
+        {
+          "name": "Platz d. Opfer d. Nationalsoz.",
+          "corrected_name": "Platz der Opfer des Nationalsozialismus",
+          "coordinates": {
+            "latitude": 48.1408,
+            "longitude": 11.5739
+          }
+        },
+        {
+          "name": "Maximilianplatz",
+          "corrected_name": "Maximilianplatz",
+          "coordinates": {
+            "latitude": 48.1406,
+            "longitude": 11.5678
+          }
+        },
+        {
+          "name": "Justizpalast",
+          "corrected_name": "Justizpalast (Munich)",
+          "coordinates": {
+            "latitude": 48.1396,
+            "longitude": 11.5641
+          }
+        },
+        {
+          "name": "Junendsästehaus",
+          "corrected_name": "Jugendherberge München City",
+          "coordinates": {
+            "latitude": 48.1408,
+            "longitude": 11.554
+          }
+        }
+      ]
+    },
+    {
+      "city": "Munich",
+      "date": "August 5",
+      "activities": [
+        {
+          "name": "Junendsästehaus",
+          "corrected_name": "Jugendherberge München City",
+          "coordinates": {
+            "latitude": 48.1408,
+            "longitude": 11.554
+          }
+        },
+        {
+          "name": "Basilika St. Bonifaz",
+          "corrected_name": "Basilika St. Bonifaz",
+          "coordinates": {
+            "latitude": 48.1378,
+            "longitude": 11.5621
+          }
+        },
+        {
+          "name": "Karolinenplatz",
+          "corrected_name": "Karolinenplatz",
+          "coordinates": {
+            "latitude": 48.1466,
+            "longitude": 11.5714
+          }
+        },
+        {
+          "name": "Obelisk",
+          "corrected_name": "Obelisk (Karolinenplatz)",
+          "coordinates": {
+            "latitude": 48.1467,
+            "longitude": 11.5713
+          }
+        },
+        {
+          "name": "Glyptothek",
+          "corrected_name": "Glyptothek",
+          "coordinates": {
+            "latitude": 48.1456,
+            "longitude": 11.5645
+          }
+        },
+        {
+          "name": "Antiken sammlungen",
+          "corrected_name": "Staatliche Antikensammlungen",
+          "coordinates": {
+            "latitude": 48.1458,
+            "longitude": 11.565
+          }
+        },
+        {
+          "name": "Propylaen",
+          "corrected_name": "Propyläen",
+          "coordinates": {
+            "latitude": 48.1454,
+            "longitude": 11.5641
+          }
+        },
+        {
+          "name": "Koningsplatz",
+          "corrected_name": "Königsplatz",
+          "coordinates": {
+            "latitude": 48.1454,
+            "longitude": 11.5636
+          }
+        },
+        {
+          "name": "Alte Pinakothek",
+          "corrected_name": "Alte Pinakothek",
+          "coordinates": {
+            "latitude": 48.1491,
+            "longitude": 11.572
+          }
+        },
+        {
+          "name": "Pinakothek der Moderne",
+          "corrected_name": "Pinakothek der Moderne",
+          "coordinates": {
+            "latitude": 48.1496,
+            "longitude": 11.5712
+          }
+        },
+        {
+          "name": "Neue Pinakothek",
+          "corrected_name": "Neue Pinakothek",
+          "coordinates": {
+            "latitude": 48.1504,
+            "longitude": 11.5721
+          }
+        },
+        {
+          "name": "Academy of Fine Arts",
+          "corrected_name": "Akademie der Bildenden Künste München",
+          "coordinates": {
+            "latitude": 48.1517,
+            "longitude": 11.5794
+          }
+        },
+        {
+          "name": "Siegestor",
+          "corrected_name": "Siegestor",
+          "coordinates": {
+            "latitude": 48.1519,
+            "longitude": 11.5802
+          }
+        },
+        {
+          "name": "Universitat",
+          "corrected_name": "Ludwig-Maximilians-Universität München",
+          "coordinates": {
+            "latitude": 48.1475,
+            "longitude": 11.5802
+          }
+        },
+        {
+          "name": "Ludwigskirche",
+          "corrected_name": "Ludwigskirche",
+          "coordinates": {
+            "latitude": 48.1485,
+            "longitude": 11.5808
+          }
+        },
+        {
+          "name": "Bayerische Staatsbibliothek",
+          "corrected_name": "Bayerische Staatsbibliothek",
+          "coordinates": {
+            "latitude": 48.1489,
+            "longitude": 11.581
+          }
+        },
+        {
+          "name": "Bayer Haupt Staatsarchiv",
+          "corrected_name": "Bayerisches Hauptstaatsarchiv",
+          "coordinates": {
+            "latitude": 48.1458,
+            "longitude": 11.5645
+          }
+        },
+        {
+          "name": "Leuchtenberg Palais",
+          "corrected_name": "Leuchtenberg-Palais",
+          "coordinates": {
+            "latitude": 48.1423,
+            "longitude": 11.5833
+          }
+        },
+        {
+          "name": "Palais Ludwig Ferdinand",
+          "corrected_name": "Palais Ludwig Ferdinand",
+          "coordinates": {
+            "latitude": 48.1432,
+            "longitude": 11.5779
+          }
+        },
+        {
+          "name": "Theatinerstr.",
+          "corrected_name": "Theatinerstraße",
+          "coordinates": {
+            "latitude": 48.1399,
+            "longitude": 11.5771
+          }
+        },
+        {
+          "name": "Wein Str.",
+          "corrected_name": "Weinstraße",
+          "coordinates": {
+            "latitude": 48.1378,
+            "longitude": 11.5768
+          }
+        },
+        {
+          "name": "Marienplatz",
+          "corrected_name": "Marienplatz",
+          "coordinates": {
+            "latitude": 48.1373,
+            "longitude": 11.5756
+          }
+        },
+        {
+          "name": "Petersplatz",
+          "corrected_name": "Petersplatz (Munich)",
+          "coordinates": {
+            "latitude": 48.1371,
+            "longitude": 11.5768
+          }
+        },
+        {
+          "name": "Viktualienplatz",
+          "corrected_name": "Viktualienmarkt",
+          "coordinates": {
+            "latitude": 48.1363,
+            "longitude": 11.5776
+          }
+        },
+        {
+          "name": "Isator Platz",
+          "corrected_name": "Isartorplatz",
+          "coordinates": {
+            "latitude": 48.1345,
+            "longitude": 11.5824
+          }
+        },
+        {
+          "name": "Isator",
+          "corrected_name": "Isartor",
+          "coordinates": {
+            "latitude": 48.1349,
+            "longitude": 11.5825
+          }
+        },
+        {
+          "name": "Hofbrauhaus",
+          "corrected_name": "Hofbräuhaus am Platzl",
+          "coordinates": {
+            "latitude": 48.1377,
+            "longitude": 11.5794
+          }
+        },
+        {
+          "name": "Munzhof",
+          "corrected_name": "Münzhof (Munich)",
+          "coordinates": {
+            "latitude": 48.1383,
+            "longitude": 11.5798
+          }
+        },
+        {
+          "name": "Alter Hof",
+          "corrected_name": "Alter Hof",
+          "coordinates": {
+            "latitude": 48.1375,
+            "longitude": 11.5802
+          }
+        },
+        {
+          "name": "Altes Rathaus",
+          "corrected_name": "Altes Rathaus (Munich)",
+          "coordinates": {
+            "latitude": 48.1374,
+            "longitude": 11.5765
+          }
+        },
+        {
+          "name": "St. Peter",
+          "corrected_name": "St. Peter's Church (Munich)",
+          "coordinates": {
+            "latitude": 48.1371,
+            "longitude": 11.5767
+          }
+        },
+        {
+          "name": "Stadt Museum",
+          "corrected_name": "Münchner Stadtmuseum",
+          "coordinates": {
+            "latitude": 48.1343,
+            "longitude": 11.5724
+          }
+        },
+        {
+          "name": "Asamkirche u. Asam-Haus",
+          "corrected_name": "Asamkirche and Asam-Haus",
+          "coordinates": {
+            "latitude": 48.1341,
+            "longitude": 11.5695
+          }
+        },
+        {
+          "name": "Sendlinger Tor",
+          "corrected_name": "Sendlinger Tor",
+          "coordinates": {
+            "latitude": 48.1328,
+            "longitude": 11.5684
+          }
+        },
+        {
+          "name": "Damenstiftskirche",
+          "corrected_name": "Damenstiftskirche St. Anna",
+          "coordinates": {
+            "latitude": 48.1376,
+            "longitude": 11.5724
+          }
+        },
+        {
+          "name": "Neuhauser Str.",
+          "corrected_name": "Neuhauser Straße",
+          "coordinates": {
+            "latitude": 48.1382,
+            "longitude": 11.571
+          }
+        },
+        {
+          "name": "Kaufinger Str.",
+          "corrected_name": "Kaufingerstraße",
+          "coordinates": {
+            "latitude": 48.1378,
+            "longitude": 11.5746
+          }
+        },
+        {
+          "name": "Marienplatz",
+          "corrected_name": "Marienplatz",
+          "coordinates": {
+            "latitude": 48.1373,
+            "longitude": 11.5756
+          }
+        },
+        {
+          "name": "Kaufinger Str.",
+          "corrected_name": "Kaufingerstraße",
+          "coordinates": {
+            "latitude": 48.1378,
+            "longitude": 11.5746
+          }
+        },
+        {
+          "name": "Neuhauser Str.",
+          "corrected_name": "Neuhauser Straße",
+          "coordinates": {
+            "latitude": 48.1382,
+            "longitude": 11.571
+          }
+        },
+        {
+          "name": "Karlstor",
+          "corrected_name": "Karlstor",
+          "coordinates": {
+            "latitude": 48.1386,
+            "longitude": 11.5663
+          }
+        },
+        {
+          "name": "Karlsplatz",
+          "corrected_name": "Karlsplatz (Stachus)",
+          "coordinates": {
+            "latitude": 48.1388,
+            "longitude": 11.5658
+          }
+        },
+        {
+          "name": "Hauptbahnhof",
+          "corrected_name": "München Hauptbahnhof",
+          "coordinates": {
+            "latitude": 48.1402,
+            "longitude": 11.5583
+          }
+        },
+        {
+          "name": "Junendsästehaus",
+          "corrected_name": "Jugendherberge München City",
+          "coordinates": {
+            "latitude": 48.1408,
+            "longitude": 11.554
+          }
+        }
+      ]
+    },
+    {
+      "city": "Vienna",
+      "date": "August 6",
+      "activities": [
+        {
+          "name": "Hotel Academia",
+          "corrected_name": "Hotel Academia Wien (likely this hotel)",
+          "coordinates": {
+            "latitude": 48.2104,
+            "longitude": 16.3533
+          }
+        },
+        {
+          "name": "Friedrich Schmidt Platz",
+          "corrected_name": "Friedrich-Schmidt-Platz",
+          "coordinates": {
+            "latitude": 48.2104,
+            "longitude": 16.3571
+          }
+        },
+        {
+          "name": "Votiv Kirche",
+          "corrected_name": "Votivkirche",
+          "coordinates": {
+            "latitude": 48.2122,
+            "longitude": 16.3582
+          }
+        },
+        {
+          "name": "Sigmund Freud Park",
+          "corrected_name": "Sigmund-Freud-Park",
+          "coordinates": {
+            "latitude": 48.214,
+            "longitude": 16.359
+          }
+        },
+        {
+          "name": "Universitat",
+          "corrected_name": "Universität Wien",
+          "coordinates": {
+            "latitude": 48.2108,
+            "longitude": 16.3575
+          }
+        },
+        {
+          "name": "Rathaus Park",
+          "corrected_name": "Rathauspark",
+          "coordinates": {
+            "latitude": 48.2102,
+            "longitude": 16.3567
+          }
+        },
+        {
+          "name": "Rathaus",
+          "corrected_name": "Wiener Rathaus",
+          "coordinates": {
+            "latitude": 48.2098,
+            "longitude": 16.3575
+          }
+        },
+        {
+          "name": "Burgtheater",
+          "corrected_name": "Burgtheater",
+          "coordinates": {
+            "latitude": 48.2102,
+            "longitude": 16.3601
+          }
+        },
+        {
+          "name": "Parlament",
+          "corrected_name": "Parlament (Austrian Parliament Building)",
+          "coordinates": {
+            "latitude": 48.208,
+            "longitude": 16.3582
+          }
+        },
+        {
+          "name": "Justizpalast",
+          "corrected_name": "Justizpalast (Vienna)",
+          "coordinates": {
+            "latitude": 48.206,
+            "longitude": 16.3583
+          }
+        },
+        {
+          "name": "Museumplatz",
+          "corrected_name": "MuseumsQuartier (general area)",
+          "coordinates": {
+            "latitude": 48.2033,
+            "longitude": 16.3597
+          }
+        },
+        {
+          "name": "MUMOK",
+          "corrected_name": "MUMOK (Museum Moderner Kunst Stiftung Ludwig Wien)",
+          "coordinates": {
+            "latitude": 48.2024,
+            "longitude": 16.3595
+          }
+        },
+        {
+          "name": "Kunsthalle",
+          "corrected_name": "Kunsthalle Wien",
+          "coordinates": {
+            "latitude": 48.2029,
+            "longitude": 16.3609
+          }
+        },
+        {
+          "name": "Leopold Museum",
+          "corrected_name": "Leopold Museum",
+          "coordinates": {
+            "latitude": 48.2035,
+            "longitude": 16.3587
+          }
+        },
+        {
+          "name": "Museums Quartier",
+          "corrected_name": "MuseumsQuartier",
+          "coordinates": {
+            "latitude": 48.2033,
+            "longitude": 16.3597
+          }
+        },
+        {
+          "name": "Maria Theresien Platz",
+          "corrected_name": "Maria-Theresien-Platz",
+          "coordinates": {
+            "latitude": 48.2032,
+            "longitude": 16.3608
+          }
+        },
+        {
+          "name": "Naturhistorisches Museum",
+          "corrected_name": "Naturhistorisches Museum Wien",
+          "coordinates": {
+            "latitude": 48.2036,
+            "longitude": 16.3592
+          }
+        },
+        {
+          "name": "Kunsthistorisches Museum",
+          "corrected_name": "Kunsthistorisches Museum Wien",
+          "coordinates": {
+            "latitude": 48.2028,
+            "longitude": 16.3614
+          }
+        },
+        {
+          "name": "Hofburg",
+          "corrected_name": "Hofburg Palace",
+          "coordinates": {
+            "latitude": 48.2057,
+            "longitude": 16.3653
+          }
+        },
+        {
+          "name": "Heldenplatz",
+          "corrected_name": "Heldenplatz",
+          "coordinates": {
+            "latitude": 48.2057,
+            "longitude": 16.3644
+          }
+        },
+        {
+          "name": "Michaelerplatz",
+          "corrected_name": "Michaelerplatz",
+          "coordinates": {
+            "latitude": 48.2062,
+            "longitude": 16.3667
+          }
+        },
+        {
+          "name": "St. Michael",
+          "corrected_name": "Michaelerkirche (St. Michael's Church)",
+          "coordinates": {
+            "latitude": 48.206,
+            "longitude": 16.3671
+          }
+        },
+        {
+          "name": "Albertina",
+          "corrected_name": "Albertina Museum",
+          "coordinates": {
+            "latitude": 48.2045,
+            "longitude": 16.368
+          }
+        },
+        {
+          "name": "Albertinaplatz",
+          "corrected_name": "Albertinaplatz",
+          "coordinates": {
+            "latitude": 48.2048,
+            "longitude": 16.3683
+          }
+        },
+        {
+          "name": "Karntner Strasse",
+          "corrected_name": "Kärntner Straße",
+          "coordinates": {
+            "latitude": 48.2053,
+            "longitude": 16.3705
+          }
+        },
+        {
+          "name": "Stephansplatz",
+          "corrected_name": "Stephansplatz",
+          "coordinates": {
+            "latitude": 48.2085,
+            "longitude": 16.3734
+          }
+        },
+        {
+          "name": "Stephansdom",
+          "corrected_name": "Stephansdom (St. Stephen's Cathedral)",
+          "coordinates": {
+            "latitude": 48.2085,
+            "longitude": 16.3731
+          }
+        },
+        {
+          "name": "Rotenturn Strasse",
+          "corrected_name": "Rotenturmstraße",
+          "coordinates": {
+            "latitude": 48.2096,
+            "longitude": 16.3758
+          }
+        },
+        {
+          "name": "Fleisch Griech. Markt",
+          "corrected_name": "Fleischmarkt / Griechenbeisl area",
+          "coordinates": {
+            "latitude": 48.2118,
+            "longitude": 16.3742
+          }
+        },
+        {
+          "name": "Hauptpostamt",
+          "corrected_name": "Hauptpost (Main Post Office, Postsparkasse building)",
+          "coordinates": {
+            "latitude": 48.209,
+            "longitude": 16.3788
+          }
+        },
+        {
+          "name": "Jul. Raab Platz",
+          "corrected_name": "Julius-Raab-Platz",
+          "coordinates": {
+            "latitude": 48.2079,
+            "longitude": 16.3789
+          }
+        },
+        {
+          "name": "Reg. Geb.",
+          "corrected_name": "Regierungsgebäude (General Government Building area)",
+          "coordinates": {
+            "latitude": 48.207,
+            "longitude": 16.379
+          }
+        },
+        {
+          "name": "MAK",
+          "corrected_name": "MAK - Museum für angewandte Kunst",
+          "coordinates": {
+            "latitude": 48.2066,
+            "longitude": 16.3813
+          }
+        },
+        {
+          "name": "Stadtpark",
+          "corrected_name": "Stadtpark",
+          "coordinates": {
+            "latitude": 48.2048,
+            "longitude": 16.3798
+          }
+        },
+        {
+          "name": "Kursalon",
+          "corrected_name": "Kursalon Hübner",
+          "coordinates": {
+            "latitude": 48.203,
+            "longitude": 16.3794
+          }
+        },
+        {
+          "name": "Franzisk Kirche",
+          "corrected_name": "Franziskanerkirche",
+          "coordinates": {
+            "latitude": 48.2048,
+            "longitude": 16.373
+          }
+        },
+        {
+          "name": "Stephansplatz",
+          "corrected_name": "Stephansplatz",
+          "coordinates": {
+            "latitude": 48.2085,
+            "longitude": 16.3734
+          }
+        },
+        {
+          "name": "Graben",
+          "corrected_name": "Graben",
+          "coordinates": {
+            "latitude": 48.2093,
+            "longitude": 16.3708
+          }
+        },
+        {
+          "name": "Kohlmarkt",
+          "corrected_name": "Kohlmarkt",
+          "coordinates": {
+            "latitude": 48.2078,
+            "longitude": 16.3686
+          }
+        },
+        {
+          "name": "Horburg",
+          "corrected_name": "Hofburg Palace (assuming typo for Hofburg)",
+          "coordinates": {
+            "latitude": 48.2057,
+            "longitude": 16.3653
+          }
+        },
+        {
+          "name": "Burg Ring",
+          "corrected_name": "Burgring (Ringstraße)",
+          "coordinates": {
+            "latitude": 48.2053,
+            "longitude": 16.3618
+          }
+        },
+        {
+          "name": "Parlament",
+          "corrected_name": "Parlament (Austrian Parliament Building)",
+          "coordinates": {
+            "latitude": 48.208,
+            "longitude": 16.3582
+          }
+        },
+        {
+          "name": "Hotel Academia",
+          "corrected_name": "Hotel Academia Wien",
+          "coordinates": {
+            "latitude": 48.2104,
+            "longitude": 16.3533
+          }
+        }
+      ]
+    },
+    {
+      "city": "Vienna",
+      "date": "August 7",
+      "activities": [
+        {
+          "name": "Hotel Academia",
+          "corrected_name": "Hotel Academia Wien",
+          "coordinates": {
+            "latitude": 48.2104,
+            "longitude": 16.3533
+          }
+        },
+        {
+          "name": "Museum Str.",
+          "corrected_name": "Museumstraße",
+          "coordinates": {
+            "latitude": 48.2045,
+            "longitude": 16.3575
+          }
+        },
+        {
+          "name": "Museumplatz",
+          "corrected_name": "MuseumsQuartier (general area)",
+          "coordinates": {
+            "latitude": 48.2033,
+            "longitude": 16.3597
+          }
+        },
+        {
+          "name": "Akademie der bildenden Kunste",
+          "corrected_name": "Akademie der bildenden Künste Wien",
+          "coordinates": {
+            "latitude": 48.201,
+            "longitude": 16.3644
+          }
+        },
+        {
+          "name": "Robert Stolz Platz",
+          "corrected_name": "Robert-Stolz-Platz",
+          "coordinates": {
+            "latitude": 48.2003,
+            "longitude": 16.3681
+          }
+        },
+        {
+          "name": "Staatsoper",
+          "corrected_name": "Wiener Staatsoper",
+          "coordinates": {
+            "latitude": 48.201,
+            "longitude": 16.3687
+          }
+        },
+        {
+          "name": "Walfisch gasse",
+          "corrected_name": "Walfischgasse",
+          "coordinates": {
+            "latitude": 48.2015,
+            "longitude": 16.3705
+          }
+        },
+        {
+          "name": "Scheling gasse",
+          "corrected_name": "Schellinggasse",
+          "coordinates": {
+            "latitude": 48.203,
+            "longitude": 16.3712
+          }
+        },
+        {
+          "name": "Coburgbast.",
+          "corrected_name": "Coburgbastei (Palais Coburg)",
+          "coordinates": {
+            "latitude": 48.2071,
+            "longitude": 16.3752
+          }
+        },
+        {
+          "name": "Gartenbau prom.",
+          "corrected_name": "Gartenbaupromenade",
+          "coordinates": {
+            "latitude": 48.2062,
+            "longitude": 16.3771
+          }
+        },
+        {
+          "name": "Stadtpark",
+          "corrected_name": "Stadtpark",
+          "coordinates": {
+            "latitude": 48.2048,
+            "longitude": 16.3798
+          }
+        },
+        {
+          "name": "Landstrasser",
+          "corrected_name": "Landstraßer Hauptstraße (District Landstraße)",
+          "coordinates": {
+            "latitude": 48.196,
+            "longitude": 16.388
+          }
+        },
+        {
+          "name": "Radetzky Platz",
+          "corrected_name": "Radetzkyplatz",
+          "coordinates": {
+            "latitude": 48.1977,
+            "longitude": 16.3892
+          }
+        },
+        {
+          "name": "Donaukanal",
+          "corrected_name": "Donaukanal (Danube Canal)",
+          "coordinates": {
+            "latitude": 48.208,
+            "longitude": 16.382
+          }
+        },
+        {
+          "name": "Volksprater",
+          "corrected_name": "Wiener Prater (includes Volksprater)",
+          "coordinates": {
+            "latitude": 48.219,
+            "longitude": 16.402
+          }
+        },
+        {
+          "name": "Mexico Platz",
+          "corrected_name": "Mexikoplatz",
+          "coordinates": {
+            "latitude": 48.225,
+            "longitude": 16.4107
+          }
+        },
+        {
+          "name": "Donau",
+          "corrected_name": "Donau (Danube River, Vienna)",
+          "coordinates": {
+            "latitude": 48.232,
+            "longitude": 16.40
+          }
+        },
+        {
+          "name": "Neue Donau",
+          "corrected_name": "Neue Donau (New Danube)",
+          "coordinates": {
+            "latitude": 48.245,
+            "longitude": 16.40
+          }
+        },
+        {
+          "name": "Donau City",
+          "corrected_name": "Donau City",
+          "coordinates": {
+            "latitude": 48.2335,
+            "longitude": 16.415
+          }
+        },
+        {
+          "name": "Donau Park",
+          "corrected_name": "Donaupark",
+          "coordinates": {
+            "latitude": 48.24,
+            "longitude": 16.40
+          }
+        },
+        {
+          "name": "Donau City",
+          "corrected_name": "Donau City",
+          "coordinates": {
+            "latitude": 48.2335,
+            "longitude": 16.415
+          }
+        },
+        {
+          "name": "Donauinsel",
+          "corrected_name": "Donauinsel (Danube Island)",
+          "coordinates": {
+            "latitude": 48.22,
+            "longitude": 16.4
+          }
+        },
+        {
+          "name": "Schönbrunn",
+          "corrected_name": "Schloss Schönbrunn",
+          "coordinates": {
+            "latitude": 48.1852,
+            "longitude": 16.3119
+          }
+        },
+        {
+          "name": "Schloss Schönbrunn",
+          "corrected_name": "Schloss Schönbrunn",
+          "coordinates": {
+            "latitude": 48.1852,
+            "longitude": 16.3119
+          }
+        },
+        {
+          "name": "Hietzing",
+          "corrected_name": "Hietzing (District)",
+          "coordinates": {
+            "latitude": 48.186,
+            "longitude": 16.29
+          }
+        },
+        {
+          "name": "Josefstadter Str.",
+          "corrected_name": "Josefstädter Straße",
+          "coordinates": {
+            "latitude": 48.21,
+            "longitude": 16.34
+          }
+        },
+        {
+          "name": "Hotel Academia",
+          "corrected_name": "Hotel Academia Wien",
+          "coordinates": {
+            "latitude": 48.2104,
+            "longitude": 16.3533
+          }
+        }
+      ]
+    },
+    {
+      "city": "Vienna",
+      "date": "August 8",
+      "activities": [
+        {
+          "name": "Hotel Academia",
+          "corrected_name": "Hotel Academia Wien",
+          "coordinates": {
+            "latitude": 48.2104,
+            "longitude": 16.3533
+          }
+        },
+        {
+          "name": "Museum Str.",
+          "corrected_name": "Museumstraße",
+          "coordinates": {
+            "latitude": 48.2045,
+            "longitude": 16.3575
+          }
+        },
+        {
+          "name": "Museumplatz",
+          "corrected_name": "MuseumsQuartier (general area)",
+          "coordinates": {
+            "latitude": 48.2033,
+            "longitude": 16.3597
+          }
+        },
+        {
+          "name": "Staatsoper",
+          "corrected_name": "Wiener Staatsoper",
+          "coordinates": {
+            "latitude": 48.201,
+            "longitude": 16.3687
+          }
+        },
+        {
+          "name": "Karlsplatz",
+          "corrected_name": "Karlsplatz",
+          "coordinates": {
+            "latitude": 48.199,
+            "longitude": 16.3702
+          }
+        },
+        {
+          "name": "Karlskirche",
+          "corrected_name": "Karlskirche",
+          "coordinates": {
+            "latitude": 48.1989,
+            "longitude": 16.3702
+          }
+        },
+        {
+          "name": "Kunstlerhaus",
+          "corrected_name": "Künstlerhaus Wien",
+          "coordinates": {
+            "latitude": 48.2003,
+            "longitude": 16.3713
+          }
+        },
+        {
+          "name": "Musikverein",
+          "corrected_name": "Wiener Musikverein",
+          "coordinates": {
+            "latitude": 48.201,
+            "longitude": 16.3719
+          }
+        },
+        {
+          "name": "Schwarzenbergplatz",
+          "corrected_name": "Schwarzenbergplatz",
+          "coordinates": {
+            "latitude": 48.2007,
+            "longitude": 16.3734
+          }
+        },
+        {
+          "name": "Belvedere",
+          "corrected_name": "Belvedere Palace",
+          "coordinates": {
+            "latitude": 48.1927,
+            "longitude": 16.3789
+          }
+        },
+        {
+          "name": "Belbedergarten",
+          "corrected_name": "Belvedere Garten",
+          "coordinates": {
+            "latitude": 48.194,
+            "longitude": 16.377
+          }
+        },
+        {
+          "name": "Schwarzenbergplatz",
+          "corrected_name": "Schwarzenbergplatz",
+          "coordinates": {
+            "latitude": 48.2007,
+            "longitude": 16.3734
+          }
+        },
+        {
+          "name": "Haus der Musik",
+          "corrected_name": "Haus der Musik (House of Music)",
+          "coordinates": {
+            "latitude": 48.2052,
+            "longitude": 16.3707
+          }
+        },
+        {
+          "name": "Karntner Strasse",
+          "corrected_name": "Kärntner Straße",
+          "coordinates": {
+            "latitude": 48.2053,
+            "longitude": 16.3705
+          }
+        },
+        {
+          "name": "Stephansplatz",
+          "corrected_name": "Stephansplatz",
+          "coordinates": {
+            "latitude": 48.2085,
+            "longitude": 16.3734
+          }
+        },
+        {
+          "name": "Petersplatz",
+          "corrected_name": "Petersplatz (Vienna)",
+          "coordinates": {
+            "latitude": 48.2097,
+            "longitude": 16.3712
+          }
+        },
+        {
+          "name": "St. Peter",
+          "corrected_name": "Peterskirche (St. Peter's Church, Vienna)",
+          "coordinates": {
+            "latitude": 48.2098,
+            "longitude": 16.3714
+          }
+        },
+        {
+          "name": "Am Hof",
+          "corrected_name": "Am Hof (Vienna)",
+          "coordinates": {
+            "latitude": 48.2104,
+            "longitude": 16.37
+          }
+        },
+        {
+          "name": "Borse Platz",
+          "corrected_name": "Börseplatz",
+          "coordinates": {
+            "latitude": 48.214,
+            "longitude": 16.368
+          }
+        },
+        {
+          "name": "Borse",
+          "corrected_name": "Wiener Börse (Vienna Stock Exchange)",
+          "coordinates": {
+            "latitude": 48.214,
+            "longitude": 16.368
+          }
+        },
+        {
+          "name": "Schotten Ring",
+          "corrected_name": "Schottenring (Ringstraße)",
+          "coordinates": {
+            "latitude": 48.213,
+            "longitude": 16.365
+          }
+        },
+        {
+          "name": "Schotten gasse",
+          "corrected_name": "Schottengasse",
+          "coordinates": {
+            "latitude": 48.2109,
+            "longitude": 16.3658
+          }
+        },
+        {
+          "name": "Minoriten Platz",
+          "corrected_name": "Minoritenplatz",
+          "coordinates": {
+            "latitude": 48.2083,
+            "longitude": 16.3626
+          }
+        },
+        {
+          "name": "Volksgarten",
+          "corrected_name": "Volksgarten (Vienna)",
+          "coordinates": {
+            "latitude": 48.2079,
+            "longitude": 16.3615
+          }
+        },
+        {
+          "name": "Rathaus Park",
+          "corrected_name": "Rathauspark",
+          "coordinates": {
+            "latitude": 48.2102,
+            "longitude": 16.3567
+          }
+        },
+        {
+          "name": "Minoriten Platz",
+          "corrected_name": "Minoritenplatz",
+          "coordinates": {
+            "latitude": 48.2083,
+            "longitude": 16.3626
+          }
+        },
+        {
+          "name": "Michaelerplatz",
+          "corrected_name": "Michaelerplatz",
+          "coordinates": {
+            "latitude": 48.2062,
+            "longitude": 16.3667
+          }
+        },
+        {
+          "name": "Kohlmarkt",
+          "corrected_name": "Kohlmarkt",
+          "coordinates": {
+            "latitude": 48.2078,
+            "longitude": 16.3686
+          }
+        },
+        {
+          "name": "Graben",
+          "corrected_name": "Graben",
+          "coordinates": {
+            "latitude": 48.2093,
+            "longitude": 16.3708
+          }
+        },
+        {
+          "name": "Stephansplatz",
+          "corrected_name": "Stephansplatz",
+          "coordinates": {
+            "latitude": 48.2085,
+            "longitude": 16.3734
+          }
+        },
+        {
+          "name": "Stadtpark",
+          "corrected_name": "Stadtpark",
+          "coordinates": {
+            "latitude": 48.2048,
+            "longitude": 16.3798
+          }
+        },
+        {
+          "name": "Bhf Wien Mitte",
+          "corrected_name": "Bahnhof Wien Mitte",
+          "coordinates": {
+            "latitude": 48.206,
+            "longitude": 16.384
+          }
+        },
+        {
+          "name": "Stadtpark",
+          "corrected_name": "Stadtpark",
+          "coordinates": {
+            "latitude": 48.2048,
+            "longitude": 16.3798
+          }
+        },
+        {
+          "name": "Stephansplatz",
+          "corrected_name": "Stephansplatz",
+          "coordinates": {
+            "latitude": 48.2085,
+            "longitude": 16.3734
+          }
+        },
+        {
+          "name": "Graben",
+          "corrected_name": "Graben",
+          "coordinates": {
+            "latitude": 48.2093,
+            "longitude": 16.3708
+          }
+        },
+        {
+          "name": "Am Hof",
+          "corrected_name": "Am Hof (Vienna)",
+          "coordinates": {
+            "latitude": 48.2104,
+            "longitude": 16.37
+          }
+        },
+        {
+          "name": "Borse",
+          "corrected_name": "Wiener Börse (Vienna Stock Exchange)",
+          "coordinates": {
+            "latitude": 48.214,
+            "longitude": 16.368
+          }
+        },
+        {
+          "name": "Schotten Ring",
+          "corrected_name": "Schottenring (Ringstraße)",
+          "coordinates": {
+            "latitude": 48.213,
+            "longitude": 16.365
+          }
+        },
+        {
+          "name": "Universitat",
+          "corrected_name": "Universität Wien",
+          "coordinates": {
+            "latitude": 48.2108,
+            "longitude": 16.3575
+          }
+        },
+        {
+          "name": "Rathaus Park",
+          "corrected_name": "Rathauspark",
+          "coordinates": {
+            "latitude": 48.2102,
+            "longitude": 16.3567
+          }
+        },
+        {
+          "name": "Rathaus",
+          "corrected_name": "Wiener Rathaus",
+          "coordinates": {
+            "latitude": 48.2098,
+            "longitude": 16.3575
+          }
+        },
+        {
+          "name": "Hotel Academia",
+          "corrected_name": "Hotel Academia Wien",
+          "coordinates": {
+            "latitude": 48.2104,
+            "longitude": 16.3533
+          }
+        }
+      ]
+    },
+    {
+      "city": "Innsbruck",
+      "date": "August 9",
+      "activities": [
+        {
+          "name": "Hauptbahnhof",
+          "corrected_name": "Innsbruck Hauptbahnhof",
+          "coordinates": {
+            "latitude": 47.2635,
+            "longitude": 11.4014
+          }
+        },
+        {
+          "name": "Museumstrasse",
+          "corrected_name": "Museumstraße",
+          "coordinates": {
+            "latitude": 47.2646,
+            "longitude": 11.3986
+          }
+        },
+        {
+          "name": "Ferdinandeum",
+          "corrected_name": "Tiroler Landesmuseum Ferdinandeum",
+          "coordinates": {
+            "latitude": 47.2662,
+            "longitude": 11.398
+          }
+        },
+        {
+          "name": "Francis Kaner Platz",
+          "corrected_name": "Franziskanerplatz",
+          "coordinates": {
+            "latitude": 47.2677,
+            "longitude": 11.397
+          }
+        },
+        {
+          "name": "Hofkirche",
+          "corrected_name": "Hofkirche (Court Church, Innsbruck)",
+          "coordinates": {
+            "latitude": 47.2683,
+            "longitude": 11.3972
+          }
+        },
+        {
+          "name": "Leopoldsbrunnen",
+          "corrected_name": "Leopoldsbrunnen",
+          "coordinates": {
+            "latitude": 47.2688,
+            "longitude": 11.3978
+          }
+        },
+        {
+          "name": "Landestheater",
+          "corrected_name": "Tiroler Landestheater Innsbruck",
+          "coordinates": {
+            "latitude": 47.2694,
+            "longitude": 11.3985
+          }
+        },
+        {
+          "name": "Hofgarten",
+          "corrected_name": "Hofgarten (Innsbruck)",
+          "coordinates": {
+            "latitude": 47.271,
+            "longitude": 11.398
+          }
+        },
+        {
+          "name": "Congress Innsbruck",
+          "corrected_name": "Congress Innsbruck",
+          "coordinates": {
+            "latitude": 47.271,
+            "longitude": 11.397
+          }
+        },
+        {
+          "name": "Kaiserliche Hofburg",
+          "corrected_name": "Hofburg Innsbruck (Imperial Palace)",
+          "coordinates": {
+            "latitude": 47.2693,
+            "longitude": 11.3968
+          }
+        },
+        {
+          "name": "Dom Platz",
+          "corrected_name": "Domplatz (Innsbruck)",
+          "coordinates": {
+            "latitude": 47.2688,
+            "longitude": 11.3934
+          }
+        },
+        {
+          "name": "Dom Zu St. Jakob",
+          "corrected_name": "Dom zu St. Jakob (St. James's Cathedral)",
+          "coordinates": {
+            "latitude": 47.2687,
+            "longitude": 11.3932
+          }
+        },
+        {
+          "name": "Hofgasse",
+          "corrected_name": "Hofgasse",
+          "coordinates": {
+            "latitude": 47.2679,
+            "longitude": 11.3934
+          }
+        },
+        {
+          "name": "Goldenes Dachl",
+          "corrected_name": "Goldenes Dachl (Golden Roof)",
+          "coordinates": {
+            "latitude": 47.2684,
+            "longitude": 11.3933
+          }
+        },
+        {
+          "name": "Maximilianeum",
+          "corrected_name": "Maximilianeum (Innsbruck, near Hofburg)",
+          "coordinates": {
+            "latitude": 47.2688,
+            "longitude": 11.3952
+          }
+        },
+        {
+          "name": "Helblinghaus",
+          "corrected_name": "Helblinghaus",
+          "coordinates": {
+            "latitude": 47.2685,
+            "longitude": 11.3933
+          }
+        },
+        {
+          "name": "Altes Rathaus",
+          "corrected_name": "Altes Rathaus (Innsbruck)",
+          "coordinates": {
+            "latitude": 47.2678,
+            "longitude": 11.3931
+          }
+        },
+        {
+          "name": "Stadtturm",
+          "corrected_name": "Stadtturm (City Tower, Innsbruck)",
+          "coordinates": {
+            "latitude": 47.2679,
+            "longitude": 11.393
+          }
+        },
+        {
+          "name": "Ottoburg-goldener Adler",
+          "corrected_name": "Ottoburg / Goldener Adler (Historic Buildings)",
+          "coordinates": {
+            "latitude": 47.2697,
+            "longitude": 11.3936
+          }
+        },
+        {
+          "name": "Inn",
+          "corrected_name": "Inn River (Innsbruck)",
+          "coordinates": {
+            "latitude": 47.271,
+            "longitude": 11.393
+          }
+        },
+        {
+          "name": "Friedich Strasse",
+          "corrected_name": "Herzog-Friedrich-Straße",
+          "coordinates": {
+            "latitude": 47.2684,
+            "longitude": 11.3925
+          }
+        },
+        {
+          "name": "Francis Kaner Platz",
+          "corrected_name": "Franziskanerplatz",
+          "coordinates": {
+            "latitude": 47.2677,
+            "longitude": 11.397
+          }
+        },
+        {
+          "name": "Hofkirche",
+          "corrected_name": "Hofkirche (Court Church, Innsbruck)",
+          "coordinates": {
+            "latitude": 47.2683,
+            "longitude": 11.3972
+          }
+        },
+        {
+          "name": "Volkskunstmuseum",
+          "corrected_name": "Tiroler Volkskunstmuseum",
+          "coordinates": {
+            "latitude": 47.268,
+            "longitude": 11.3975
+          }
+        },
+        {
+          "name": "Alte Universitat",
+          "corrected_name": "Alte Universität (Innsbruck)",
+          "coordinates": {
+            "latitude": 47.2684,
+            "longitude": 11.3942
+          }
+        },
+        {
+          "name": "Jesuiten Kirche",
+          "corrected_name": "Jesuitenkirche (Innsbruck)",
+          "coordinates": {
+            "latitude": 47.2675,
+            "longitude": 11.395
+          }
+        },
+        {
+          "name": "Synagoge",
+          "corrected_name": "Innsbruck Synagoge",
+          "coordinates": {
+            "latitude": 47.267,
+            "longitude": 11.402
+          }
+        },
+        {
+          "name": "Museumstrasse",
+          "corrected_name": "Museumstraße",
+          "coordinates": {
+            "latitude": 47.2646,
+            "longitude": 11.3986
+          }
+        },
+        {
+          "name": "Maria Theresien Strasse",
+          "corrected_name": "Maria-Theresien-Straße",
+          "coordinates": {
+            "latitude": 47.2647,
+            "longitude": 11.3946
+          }
+        },
+        {
+          "name": "Annasaule",
+          "corrected_name": "Annasäule (St. Anne's Column)",
+          "coordinates": {
+            "latitude": 47.2655,
+            "longitude": 11.3946
+          }
+        },
+        {
+          "name": "Altes Landhaus",
+          "corrected_name": "Altes Landhaus (Old State Parliament Building)",
+          "coordinates": {
+            "latitude": 47.2638,
+            "longitude": 11.394
+          }
+        },
+        {
+          "name": "Triumphpforte",
+          "corrected_name": "Triumphpforte (Triumphal Arch)",
+          "coordinates": {
+            "latitude": 47.2599,
+            "longitude": 11.3947
+          }
+        },
+        {
+          "name": "Museumstrasse",
+          "corrected_name": "Museumstraße",
+          "coordinates": {
+            "latitude": 47.2646,
+            "longitude": 11.3986
+          }
+        },
+        {
+          "name": "Musikschule",
+          "corrected_name": "Tiroler Landeskonservatorium (Music School)",
+          "coordinates": {
+            "latitude": 47.269,
+            "longitude": 11.397
+          }
+        },
+        {
+          "name": "Markthalle",
+          "corrected_name": "Markthalle Innsbruck",
+          "coordinates": {
+            "latitude": 47.2699,
+            "longitude": 11.3934
+          }
+        },
+        {
+          "name": "Inn",
+          "corrected_name": "Inn River (Innsbruck)",
+          "coordinates": {
+            "latitude": 47.271,
+            "longitude": 11.393
+          }
+        },
+        {
+          "name": "Universitat Brucke",
+          "corrected_name": "Universitätsbrücke (University Bridge)",
+          "coordinates": {
+            "latitude": 47.2662,
+            "longitude": 11.3855
+          }
+        },
+        {
+          "name": "Mariahilf",
+          "corrected_name": "Mariahilf (Innsbruck District)",
+          "coordinates": {
+            "latitude": 47.2716,
+            "longitude": 11.3908
+          }
+        },
+        {
+          "name": "Hottingergasse",
+          "corrected_name": "Höttinger Gasse",
+          "coordinates": {
+            "latitude": 47.2709,
+            "longitude": 11.3892
+          }
+        },
+        {
+          "name": "Riedgasse",
+          "corrected_name": "Riedgasse",
+          "coordinates": {
+            "latitude": 47.2728,
+            "longitude": 11.3898
+          }
+        },
+        {
+          "name": "Innstrasse",
+          "corrected_name": "Innstraße",
+          "coordinates": {
+            "latitude": 47.272,
+            "longitude": 11.3905
+          }
+        },
+        {
+          "name": "Hofgarten",
+          "corrected_name": "Hofgarten (Innsbruck)",
+          "coordinates": {
+            "latitude": 47.271,
+            "longitude": 11.398
+          }
+        },
+        {
+          "name": "Hofgasse",
+          "corrected_name": "Hofgasse",
+          "coordinates": {
+            "latitude": 47.2679,
+            "longitude": 11.3934
+          }
+        },
+        {
+          "name": "Friedich Strasse",
+          "corrected_name": "Herzog-Friedrich-Straße",
+          "coordinates": {
+            "latitude": 47.2684,
+            "longitude": 11.3925
+          }
+        },
+        {
+          "name": "Maria Theresien Strasse",
+          "corrected_name": "Maria-Theresien-Straße",
+          "coordinates": {
+            "latitude": 47.2647,
+            "longitude": 11.3946
+          }
+        },
+        {
+          "name": "Bozner Platz",
+          "corrected_name": "Bozner Platz",
+          "coordinates": {
+            "latitude": 47.2625,
+            "longitude": 11.4002
+          }
+        },
+        {
+          "name": "Rudolfsbrunnen",
+          "corrected_name": "Rudolfsbrunnen (Rudolf's Fountain)",
+          "coordinates": {
+            "latitude": 47.2638,
+            "longitude": 11.4014
+          }
+        },
+        {
+          "name": "Hauptbahnhof",
+          "corrected_name": "Innsbruck Hauptbahnhof",
+          "coordinates": {
+            "latitude": 47.2635,
+            "longitude": 11.4014
+          }
+        }
+      ]
+    },
+    {
+      "city": "Lucerne",
+      "date": "August 10",
+      "activities": [
+        {
+          "name": "Bahnhof",
+          "corrected_name": "Luzern Bahnhof (Lucerne Railway Station)",
+          "coordinates": {
+            "latitude": 47.0494,
+            "longitude": 8.3073
+          }
+        },
+        {
+          "name": "Bahnhofstrasse",
+          "corrected_name": "Bahnhofstrasse (Lucerne)",
+          "coordinates": {
+            "latitude": 47.049,
+            "longitude": 8.307
+          }
+        },
+        {
+          "name": "Puente de la Capilla",
+          "corrected_name": "Kapellbrücke (Chapel Bridge)",
+          "coordinates": {
+            "latitude": 47.0505,
+            "longitude": 8.3077
+          }
+        },
+        {
+          "name": "Torre del Agua",
+          "corrected_name": "Wasserturm (Water Tower, Lucerne)",
+          "coordinates": {
+            "latitude": 47.0507,
+            "longitude": 8.3074
+          }
+        },
+        {
+          "name": "Iglesia de los Jesuitas",
+          "corrected_name": "Jesuitenkirche (Lucerne)",
+          "coordinates": {
+            "latitude": 47.0492,
+            "longitude": 8.3045
+          }
+        },
+        {
+          "name": "Palacio Ritter",
+          "corrected_name": "Historisches Museum Luzern (Ritterpalast)",
+          "coordinates": {
+            "latitude": 47.0503,
+            "longitude": 8.3043
+          }
+        },
+        {
+          "name": "Iglesia de los Franciscanos",
+          "corrected_name": "Franziskanerkirche (Lucerne)",
+          "coordinates": {
+            "latitude": 47.0498,
+            "longitude": 8.303
+          }
+        },
+        {
+          "name": "Dique Agujas",
+          "corrected_name": "Nadelwehr (Needle Dam)",
+          "coordinates": {
+            "latitude": 47.0487,
+            "longitude": 8.3014
+          }
+        },
+        {
+          "name": "Puente del Molino",
+          "corrected_name": "Spreuerbrücke (Spreuer Bridge)",
+          "coordinates": {
+            "latitude": 47.0503,
+            "longitude": 8.3012
+          }
+        },
+        {
+          "name": "Reuss",
+          "corrected_name": "Reuss River (Lucerne)",
+          "coordinates": {
+            "latitude": 47.050,
+            "longitude": 8.30
+          }
+        },
+        {
+          "name": "Muralla de Musegg",
+          "corrected_name": "Museggmauer (Musegg Wall)",
+          "coordinates": {
+            "latitude": 47.055,
+            "longitude": 8.307
+          }
+        },
+        {
+          "name": "Hirschen Platz",
+          "corrected_name": "Hirschenplatz",
+          "coordinates": {
+            "latitude": 47.0519,
+            "longitude": 8.3056
+          }
+        },
+        {
+          "name": "Weinmarkt",
+          "corrected_name": "Weinmarkt",
+          "coordinates": {
+            "latitude": 47.0528,
+            "longitude": 8.3056
+          }
+        },
+        {
+          "name": "Kornmarkt",
+          "corrected_name": "Kornmarkt (Lucerne)",
+          "coordinates": {
+            "latitude": 47.0526,
+            "longitude": 8.3061
+          }
+        },
+        {
+          "name": "Ayuntamiento",
+          "corrected_name": "Rathaus (Lucerne Town Hall)",
+          "coordinates": {
+            "latitude": 47.0526,
+            "longitude": 8.3062
+          }
+        },
+        {
+          "name": "Kapell Platz",
+          "corrected_name": "Kapellplatz",
+          "coordinates": {
+            "latitude": 47.0518,
+            "longitude": 8.3082
+          }
+        },
+        {
+          "name": "Falkenplatz",
+          "corrected_name": "Falkenplatz",
+          "coordinates": {
+            "latitude": 47.0515,
+            "longitude": 8.3093
+          }
+        },
+        {
+          "name": "Hertensteinstrasse",
+          "corrected_name": "Hertensteinstrasse",
+          "coordinates": {
+            "latitude": 47.0519,
+            "longitude": 8.3106
+          }
+        },
+        {
+          "name": "Lowen Platz",
+          "corrected_name": "Löwenplatz",
+          "coordinates": {
+            "latitude": 47.0554,
+            "longitude": 8.3105
+          }
+        },
+        {
+          "name": "“El León Moribundo”",
+          "corrected_name": "Löwendenkmal (Lion Monument)",
+          "coordinates": {
+            "latitude": 47.0554,
+            "longitude": 8.3105
+          }
+        },
+        {
+          "name": "Hofkirche",
+          "corrected_name": "Hofkirche St. Leodegar (Lucerne)",
+          "coordinates": {
+            "latitude": 47.0543,
+            "longitude": 8.3134
+          }
+        },
+        {
+          "name": "Haldenstrasse",
+          "corrected_name": "Haldenstrasse",
+          "coordinates": {
+            "latitude": 47.052,
+            "longitude": 8.312
+          }
+        },
+        {
+          "name": "Seebrucke",
+          "corrected_name": "Seebrücke (Lake Bridge, Lucerne)",
+          "coordinates": {
+            "latitude": 47.0494,
+            "longitude": 8.3083
+          }
+        },
+        {
+          "name": "Inselipark",
+          "corrected_name": "Inseli Park",
+          "coordinates": {
+            "latitude": 47.0483,
+            "longitude": 8.3069
+          }
+        },
+        {
+          "name": "Puente de la Capilla",
+          "corrected_name": "Kapellbrücke (Chapel Bridge)",
+          "coordinates": {
+            "latitude": 47.0505,
+            "longitude": 8.3077
+          }
+        },
+        {
+          "name": "Banhof",
+          "corrected_name": "Luzern Bahnhof (Lucerne Railway Station)",
+          "coordinates": {
+            "latitude": 47.0494,
+            "longitude": 8.3073
+          }
+        }
+      ]
+    },
+    {
+      "city": "Lausanne",
+      "date": "August 11",
+      "activities": {
+        "morning": [
+          {
+            "name": "Auberge de Jeunesse",
+            "corrected_name": "Auberge de Jeunesse Lausanne (Youth Hostel)",
+            "coordinates": {
+              "latitude": 46.5204,
+              "longitude": 6.6214
+            }
+          },
+          {
+            "name": "Avenue L. Ruchonnet",
+            "corrected_name": "Avenue Louis-Ruchonnet",
+            "coordinates": {
+              "latitude": 46.517,
+              "longitude": 6.629
+            }
+          },
+          {
+            "name": "Place de la Gare",
+            "corrected_name": "Place de la Gare (Lausanne)",
+            "coordinates": {
+              "latitude": 46.5165,
+              "longitude": 6.6306
+            }
+          },
+          {
+            "name": "Rue du Petit Chene",
+            "corrected_name": "Rue du Petit-Chêne",
+            "coordinates": {
+              "latitude": 46.5173,
+              "longitude": 6.6321
+            }
+          },
+          {
+            "name": "Place Saint Francois",
+            "corrected_name": "Place Saint-François",
+            "coordinates": {
+              "latitude": 46.5186,
+              "longitude": 6.6341
+            }
+          },
+          {
+            "name": "Eglise Saint Francois",
+            "corrected_name": "Église Saint-François",
+            "coordinates": {
+              "latitude": 46.5188,
+              "longitude": 6.6337
+            }
+          },
+          {
+            "name": "Hotel de Ville",
+            "corrected_name": "Hôtel de Ville (Lausanne)",
+            "coordinates": {
+              "latitude": 46.5209,
+              "longitude": 6.6346
+            }
+          },
+          {
+            "name": "Place de la Palud",
+            "corrected_name": "Place de la Palud",
+            "coordinates": {
+              "latitude": 46.5211,
+              "longitude": 6.635
+            }
+          },
+          {
+            "name": "Escaleries du Marche",
+            "corrected_name": "Escaliers du Marché",
+            "coordinates": {
+              "latitude": 46.5222,
+              "longitude": 6.636
+            }
+          },
+          {
+            "name": "Cathedrale",
+            "corrected_name": "Cathédrale Notre-Dame de Lausanne",
+            "coordinates": {
+              "latitude": 46.5224,
+              "longitude": 6.6355
+            }
+          },
+          {
+            "name": "Chateau Saint Maire",
+            "corrected_name": "Château Saint-Maire",
+            "coordinates": {
+              "latitude": 46.524,
+              "longitude": 6.6372
+            }
+          },
+          {
+            "name": "Avenue de Universite",
+            "corrected_name": "Avenue de l'Université",
+            "coordinates": {
+              "latitude": 46.523,
+              "longitude": 6.634
+            }
+          },
+          {
+            "name": "Universite",
+            "corrected_name": "Université de Lausanne (Old Campus area)",
+            "coordinates": {
+              "latitude": 46.5215,
+              "longitude": 6.6342
+            }
+          },
+          {
+            "name": "Place de la Riponne",
+            "corrected_name": "Place de la Riponne",
+            "coordinates": {
+              "latitude": 46.5225,
+              "longitude": 6.6335
+            }
+          },
+          {
+            "name": "Rue de la Tour",
+            "corrected_name": "Rue de la Tour",
+            "coordinates": {
+              "latitude": 46.5235,
+              "longitude": 6.632
+            }
+          },
+          {
+            "name": "Tour de l´Ale",
+            "corrected_name": "Tour de l'Ale",
+            "coordinates": {
+              "latitude": 46.5232,
+              "longitude": 6.6293
+            }
+          },
+          {
+            "name": "Rue de l´Ale",
+            "corrected_name": "Rue de l'Ale",
+            "coordinates": {
+              "latitude": 46.5228,
+              "longitude": 6.628
+            }
+          },
+          {
+            "name": "Place Central",
+            "corrected_name": "Place Centrale (Lausanne)",
+            "coordinates": {
+              "latitude": 46.519,
+              "longitude": 6.627
+            }
+          },
+          {
+            "name": "Place de Europe",
+            "corrected_name": "Place de l'Europe",
+            "coordinates": {
+              "latitude": 46.5173,
+              "longitude": 6.6288
+            }
+          },
+          {
+            "name": "Place Ch. A-ET-A- Cingria",
+            "corrected_name": "Place Charles-A.-Cingria",
+            "coordinates": {
+              "latitude": 46.5173,
+              "longitude": 6.6265
+            }
+          },
+          {
+            "name": "Casino de Montbenon",
+            "corrected_name": "Casino de Montbenon (Cultural Center/Park)",
+            "coordinates": {
+              "latitude": 46.518,
+              "longitude": 6.6247
+            }
+          },
+          {
+            "name": "Avenue L. Ruchonnet",
+            "corrected_name": "Avenue Louis-Ruchonnet",
+            "coordinates": {
+              "latitude": 46.517,
+              "longitude": 6.629
+            }
+          },
+          {
+            "name": "Gare CFF Lausenne",
+            "corrected_name": "Gare de Lausanne",
+            "coordinates": {
+              "latitude": 46.5165,
+              "longitude": 6.6306
+            }
+          },
+          {
+            "name": "Avenue L. Ruchonnet",
+            "corrected_name": "Avenue Louis-Ruchonnet",
+            "coordinates": {
+              "latitude": 46.517,
+              "longitude": 6.629
+            }
+          },
+          {
+            "name": "Auberge de Jeunesse",
+            "corrected_name": "Auberge de Jeunesse Lausanne (Youth Hostel)",
+            "coordinates": {
+              "latitude": 46.5204,
+              "longitude": 6.6214
+            }
+          }
+        ],
+        "afternoon": [
+          {
+            "name": "Auberge de Jeunesse",
+            "corrected_name": "Auberge de Jeunesse Lausanne (Youth Hostel)",
+            "coordinates": {
+              "latitude": 46.5204,
+              "longitude": 6.6214
+            }
+          },
+          {
+            "name": "Avenue de Rhodanie",
+            "corrected_name": "Avenue de Rhodanie",
+            "coordinates": {
+              "latitude": 46.509,
+              "longitude": 6.615
+            }
+          },
+          {
+            "name": "Av. P. Coubertin",
+            "corrected_name": "Avenue Pierre de Coubertin",
+            "coordinates": {
+              "latitude": 46.5115,
+              "longitude": 6.626
+            }
+          },
+          {
+            "name": "Maladiere",
+            "corrected_name": "La Maladière (Area near lake, former stadium)",
+            "coordinates": {
+              "latitude": 46.512,
+              "longitude": 6.612
+            }
+          },
+          {
+            "name": "Cimetiere du Bois de Vaux",
+            "corrected_name": "Cimetière du Bois-de-Vaux",
+            "coordinates": {
+              "latitude": 46.511,
+              "longitude": 6.602
+            }
+          },
+          {
+            "name": "Maladiere",
+            "corrected_name": "La Maladière (Area near lake, former stadium)",
+            "coordinates": {
+              "latitude": 46.512,
+              "longitude": 6.612
+            }
+          },
+          {
+            "name": "Av. P. Coubertin",
+            "corrected_name": "Avenue Pierre de Coubertin",
+            "coordinates": {
+              "latitude": 46.5115,
+              "longitude": 6.626
+            }
+          },
+          {
+            "name": "Ruines Romaines",
+            "corrected_name": "Ruines Romaines de Vidy",
+            "coordinates": {
+              "latitude": 46.512,
+              "longitude": 6.605
+            }
+          },
+          {
+            "name": "Siege du Cio",
+            "corrected_name": "Siège du CIO (Olympic House)",
+            "coordinates": {
+              "latitude": 46.5188,
+              "longitude": 6.6074
+            }
+          },
+          {
+            "name": "Promenade de Vidy",
+            "corrected_name": "Promenade de Vidy",
+            "coordinates": {
+              "latitude": 46.511,
+              "longitude": 6.608
+            }
+          },
+          {
+            "name": "Lac Leman",
+            "corrected_name": "Lac Léman (Lake Geneva, Lausanne shore)",
+            "coordinates": {
+              "latitude": 46.505,
+              "longitude": 6.6
+            }
+          },
+          {
+            "name": "Esplanade des Xantons",
+            "corrected_name": "Esplanade de Montbenon (assuming typo, common large esplanade)",
+            "coordinates": {
+              "latitude": 46.518,
+              "longitude": 6.6247
+            }
+          },
+          {
+            "name": "Stade Juan Antonio Samarach",
+            "corrected_name": "Stade Juan-Antonio-Samaranch",
+            "coordinates": {
+              "latitude": 46.5173,
+              "longitude": 6.6085
+            }
+          },
+          {
+            "name": "Avenue de Rhodanie",
+            "corrected_name": "Avenue de Rhodanie",
+            "coordinates": {
+              "latitude": 46.509,
+              "longitude": 6.615
+            }
+          },
+          {
+            "name": "Auberge de Jeunesse",
+            "corrected_name": "Auberge de Jeunesse Lausanne (Youth Hostel)",
+            "coordinates": {
+              "latitude": 46.5204,
+              "longitude": 6.6214
+            }
+          }
+        ]
+      }
+    },
+    {
+      "city": "Geneva",
+      "date": "August 12",
+      "activities": [
+        {
+          "name": "Geneva Youth Hostel",
+          "corrected_name": "Genève Youth Hostel",
+          "coordinates": {
+            "latitude": 46.216,
+            "longitude": 6.147
+          }
+        },
+        {
+          "name": "Rue de Lausanne",
+          "corrected_name": "Rue de Lausanne",
+          "coordinates": {
+            "latitude": 46.21,
+            "longitude": 6.148
+          }
+        },
+        {
+          "name": "Eglise de Notre Dame",
+          "corrected_name": "Notre-Dame de Genève (Church)",
+          "coordinates": {
+            "latitude": 46.2052,
+            "longitude": 6.144
+          }
+        },
+        {
+          "name": "Rue de Coutance",
+          "corrected_name": "Rue de Coutance",
+          "coordinates": {
+            "latitude": 46.2065,
+            "longitude": 6.142
+          }
+        },
+        {
+          "name": "Ponts de I`lle",
+          "corrected_name": "Pont de l'Île (Island Bridge)",
+          "coordinates": {
+            "latitude": 46.205,
+            "longitude": 6.1415
+          }
+        },
+        {
+          "name": "Le Rhone",
+          "corrected_name": "Rhône River (Geneva)",
+          "coordinates": {
+            "latitude": 46.205,
+            "longitude": 6.141
+          }
+        },
+        {
+          "name": "Place de Bel-Air",
+          "corrected_name": "Place de Bel-Air",
+          "coordinates": {
+            "latitude": 46.2046,
+            "longitude": 6.1415
+          }
+        },
+        {
+          "name": "Rue de la Cité",
+          "corrected_name": "Rue de la Cité",
+          "coordinates": {
+            "latitude": 46.2029,
+            "longitude": 6.145
+          }
+        },
+        {
+          "name": "Grand Rue",
+          "corrected_name": "Grand-Rue (Geneva)",
+          "coordinates": {
+            "latitude": 46.2023,
+            "longitude": 6.146
+          }
+        },
+        {
+          "name": "Hotel de Ville",
+          "corrected_name": "Hôtel de Ville (Geneva Town Hall)",
+          "coordinates": {
+            "latitude": 46.2023,
+            "longitude": 6.1491
+          }
+        },
+        {
+          "name": "Cathedrale St. Pierre",
+          "corrected_name": "Cathédrale Saint-Pierre",
+          "coordinates": {
+            "latitude": 46.2013,
+            "longitude": 6.149
+          }
+        },
+        {
+          "name": "Place de Taconnerie",
+          "corrected_name": "Place de la Taconnerie",
+          "coordinates": {
+            "latitude": 46.201,
+            "longitude": 6.1485
+          }
+        },
+        {
+          "name": "Bourg de Four",
+          "corrected_name": "Place du Bourg-de-Four",
+          "coordinates": {
+            "latitude": 46.2007,
+            "longitude": 6.1489
+          }
+        },
+        {
+          "name": "Monument de la Reformation",
+          "corrected_name": "Mur des Réformateurs (Reformation Wall)",
+          "coordinates": {
+            "latitude": 46.1989,
+            "longitude": 6.1472
+          }
+        },
+        {
+          "name": "Universite",
+          "corrected_name": "Université de Genève (Main Building)",
+          "coordinates": {
+            "latitude": 46.199,
+            "longitude": 6.1476
+          }
+        },
+        {
+          "name": "Place de l`Universite",
+          "corrected_name": "Place de l'Université",
+          "coordinates": {
+            "latitude": 46.1985,
+            "longitude": 6.147
+          }
+        },
+        {
+          "name": "Rue du Candolle",
+          "corrected_name": "Rue du Candolle",
+          "coordinates": {
+            "latitude": 46.1995,
+            "longitude": 6.145
+          }
+        },
+        {
+          "name": "Rue du General Dufour",
+          "corrected_name": "Rue du Général-Dufour",
+          "coordinates": {
+            "latitude": 46.2005,
+            "longitude": 6.1425
+          }
+        },
+        {
+          "name": "Place de Neuve",
+          "corrected_name": "Place de Neuve",
+          "coordinates": {
+            "latitude": 46.201,
+            "longitude": 6.1432
+          }
+        },
+        {
+          "name": "Grand Theatre",
+          "corrected_name": "Grand Théâtre de Genève",
+          "coordinates": {
+            "latitude": 46.2007,
+            "longitude": 6.143
+          }
+        },
+        {
+          "name": "Promenade des Bastions",
+          "corrected_name": "Promenade des Bastions",
+          "coordinates": {
+            "latitude": 46.1995,
+            "longitude": 6.1445
+          }
+        },
+        {
+          "name": "Bd. Jacques Dalcroze",
+          "corrected_name": "Boulevard Jacques-Dalcroze",
+          "coordinates": {
+            "latitude": 46.20,
+            "longitude": 6.145
+          }
+        },
+        {
+          "name": "College Calvin",
+          "corrected_name": "Collège Calvin",
+          "coordinates": {
+            "latitude": 46.2008,
+            "longitude": 6.1465
+          }
+        },
+        {
+          "name": "Rue de Italie",
+          "corrected_name": "Rue d'Italie",
+          "coordinates": {
+            "latitude": 46.2018,
+            "longitude": 6.1495
+          }
+        },
+        {
+          "name": "Quai Gustave Ador",
+          "corrected_name": "Quai Gustave-Ador",
+          "coordinates": {
+            "latitude": 46.201,
+            "longitude": 6.156
+          }
+        },
+        {
+          "name": "Jetée des Eaux Vives",
+          "corrected_name": "Jetée des Eaux-Vives",
+          "coordinates": {
+            "latitude": 46.202,
+            "longitude": 6.1607
+          }
+        },
+        {
+          "name": "Lac Leman",
+          "corrected_name": "Lac Léman (Lake Geneva, Geneva shore)",
+          "coordinates": {
+            "latitude": 46.205,
+            "longitude": 6.155
+          }
+        },
+        {
+          "name": "Quai Gustave Ador",
+          "corrected_name": "Quai Gustave-Ador",
+          "coordinates": {
+            "latitude": 46.201,
+            "longitude": 6.156
+          }
+        },
+        {
+          "name": "Jardin Anglais",
+          "corrected_name": "Jardin Anglais (English Garden)",
+          "coordinates": {
+            "latitude": 46.2033,
+            "longitude": 6.1506
+          }
+        },
+        {
+          "name": "Horloge fleurie",
+          "corrected_name": "Horloge Fleurie (Flower Clock)",
+          "coordinates": {
+            "latitude": 46.203,
+            "longitude": 6.1509
+          }
+        },
+        {
+          "name": "Place du Port",
+          "corrected_name": "Place du Port",
+          "coordinates": {
+            "latitude": 46.2055,
+            "longitude": 6.148
+          }
+        },
+        {
+          "name": "Place de la Madeleine",
+          "corrected_name": "Place de la Madeleine",
+          "coordinates": {
+            "latitude": 46.2028,
+            "longitude": 6.145
+          }
+        },
+        {
+          "name": "Cathedrale St. Pierre",
+          "corrected_name": "Cathédrale Saint-Pierre",
+          "coordinates": {
+            "latitude": 46.2013,
+            "longitude": 6.149
+          }
+        },
+        {
+          "name": "Place du Molar",
+          "corrected_name": "Place du Molard",
+          "coordinates": {
+            "latitude": 46.2045,
+            "longitude": 6.1457
+          }
+        },
+        {
+          "name": "Place du Lac",
+          "corrected_name": "Place du Lac",
+          "coordinates": {
+            "latitude": 46.205,
+            "longitude": 6.146
+          }
+        },
+        {
+          "name": "Ponts des Bergues",
+          "corrected_name": "Pont des Bergues",
+          "coordinates": {
+            "latitude": 46.2066,
+            "longitude": 6.1465
+          }
+        },
+        {
+          "name": "Ile Rousseau",
+          "corrected_name": "Île Rousseau",
+          "coordinates": {
+            "latitude": 46.2058,
+            "longitude": 6.1448
+          }
+        },
+        {
+          "name": "Quai du Mont Blanc",
+          "corrected_name": "Quai du Mont-Blanc",
+          "coordinates": {
+            "latitude": 46.208,
+            "longitude": 6.148
+          }
+        },
+        {
+          "name": "Casino",
+          "corrected_name": "Casino de Genève",
+          "coordinates": {
+            "latitude": 46.2118,
+            "longitude": 6.152
+          }
+        },
+        {
+          "name": "Quai Wilson",
+          "corrected_name": "Quai Wilson",
+          "coordinates": {
+            "latitude": 46.21,
+            "longitude": 6.151
+          }
+        },
+        {
+          "name": "Geneva Youth Hostel",
+          "corrected_name": "Genève Youth Hostel",
+          "coordinates": {
+            "latitude": 46.216,
+            "longitude": 6.147
+          }
+        }
+      ]
+    }
+  ]
+}
